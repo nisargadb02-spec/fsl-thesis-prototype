@@ -1,0 +1,15 @@
+{
+  "resource": "PLDB",
+  "role": "external -- structured per-language feature-flag database",
+  "language": "Java",
+  "evidence_sourced": "live, 2026-11-17, from pldb.io's Java concept page and its linked feature-flag pages",
+  "axioms": {
+    "abox_exceptions": {"verdict": "support", "evidence": "PLDB's Java page feature table lists \"Exceptions | ✓\" (checked/supported).", "source_url": "https://pldb.io/concepts/java.html"},
+    "abox_closures": {"verdict": "insufficient", "evidence": "PLDB's Java feature table does not list a \"Closures\" row at all -- the feature is simply absent from the page, not marked unsupported.", "source_url": "https://pldb.io/concepts/java.html"},
+    "abox_statictyping": {"verdict": "support", "evidence": "PLDB's Java page feature table lists \"Static Typing | ✓\" (checked/supported).", "source_url": "https://pldb.io/concepts/java.html"},
+    "abox_generators": {"verdict": "insufficient", "evidence": "PLDB's Java feature table does not list a \"Generators\" row. It does list \"Iterators\" as supported, but iterators and generators are different features in PLDB's own taxonomy, and the page makes no generator-specific claim.", "source_url": "https://pldb.io/concepts/java.html"},
+    "tbox_exceptions_errorhandling": {"verdict": "insufficient", "evidence": "PLDB is a flat feature-flag table (supported/not supported per concept); it has no field for asserting a conceptual relationship such as 'Exceptions relatedTo ErrorHandling'.", "source_url": "https://pldb.io/concepts/java.html"},
+    "tbox_closures_functions": {"verdict": "insufficient", "evidence": "Same structural limitation -- no field for conceptual relationships between features.", "source_url": "https://pldb.io/concepts/java.html"},
+    "tbox_statictyping_typesystem": {"verdict": "insufficient", "evidence": "Same structural limitation -- no field for conceptual relationships between features.", "source_url": "https://pldb.io/concepts/java.html"}
+  }
+}

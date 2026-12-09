@@ -1,0 +1,15 @@
+language,axiom_id,axiom_label,fsl,pldb,wikipedia,pythondocs,realpython,external_percent_agreement
+python,abox_exceptions,Python supports Exceptions (ABox),support,insufficient,support,support,support,0.5
+python,abox_closures,Python supports Closures (ABox),support,insufficient,insufficient,support,support,0.3333333333333333
+python,abox_statictyping,Python supports StaticTyping (ABox),support,support,challenge,challenge,challenge,0.5
+python,abox_generators,Python supports Generators (ABox),support,support,support,support,support,1.0
+python,tbox_exceptions_errorhandling,Exceptions relatedTo ErrorHandling (TBox),support,insufficient,insufficient,insufficient,insufficient,1.0
+python,tbox_closures_functions,Closures relatedTo Functions (TBox),support,insufficient,insufficient,insufficient,insufficient,1.0
+python,tbox_statictyping_typesystem,StaticTyping relatedTo TypeSystem (TBox),support,insufficient,insufficient,insufficient,insufficient,1.0
+java,abox_exceptions,Java supports Exceptions (ABox),support,support,insufficient,support,support,0.5
+java,abox_closures,Java supports Closures (ABox),support,insufficient,insufficient,support,insufficient,0.5
+java,abox_statictyping,Java supports StaticTyping (ABox),support,support,support,support,support,1.0
+java,abox_generators,Java supports Generators (ABox),challenge,insufficient,insufficient,insufficient,insufficient,1.0
+java,tbox_exceptions_errorhandling,Exceptions relatedTo ErrorHandling (TBox),support,insufficient,insufficient,insufficient,insufficient,1.0
+java,tbox_closures_functions,Closures relatedTo Functions (TBox),support,insufficient,insufficient,insufficient,insufficient,1.0
+java,tbox_statictyping_typesystem,StaticTyping relatedTo TypeSystem (TBox),support,insufficient,insufficient,insufficient,insufficient,1.0

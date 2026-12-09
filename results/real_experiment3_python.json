@@ -1,0 +1,348 @@
+{
+  "generated_utc": "2026-11-09T20:46:36.970036+00:00",
+  "language": "python",
+  "note": "REAL experiment: grounded vs. ungrounded extraction, same model, same resources, same axioms, reported side by side in one place.",
+  "result": {
+    "model_used": "claude-haiku-4-5",
+    "per_axiom": {
+      "abox_exceptions": {
+        "axiom": "Python supports Exceptions (ABox)",
+        "grounded_verdicts": {
+          "pldb": "support",
+          "wikipedia": "support",
+          "pythondocs": "support",
+          "realpython": "support"
+        },
+        "ungrounded_verdicts": {
+          "pldb": "support",
+          "wikipedia": "support",
+          "pythondocs": "support",
+          "realpython": "support"
+        },
+        "grounded_summary": {
+          "n_resources_total": 4,
+          "n_support": 4,
+          "n_challenge": 0,
+          "n_insufficient": 0,
+          "n_no_rating": 0,
+          "evidence_coverage_pct": 100.0,
+          "conflicting": false,
+          "assessment_agreement_pct": 100.0,
+          "majority_verdict_among_evidenced": "support",
+          "overall_most_common_label": "support",
+          "overall_agreement_pct": 100.0
+        },
+        "ungrounded_summary": {
+          "n_resources_total": 4,
+          "n_support": 4,
+          "n_challenge": 0,
+          "n_insufficient": 0,
+          "n_no_rating": 0,
+          "evidence_coverage_pct": 100.0,
+          "conflicting": false,
+          "assessment_agreement_pct": 100.0,
+          "majority_verdict_among_evidenced": "support",
+          "overall_most_common_label": "support",
+          "overall_agreement_pct": 100.0
+        },
+        "changed_by_grounding": {
+          "pldb": false,
+          "wikipedia": false,
+          "pythondocs": false,
+          "realpython": false
+        }
+      },
+      "abox_closures": {
+        "axiom": "Python supports Closures (ABox)",
+        "grounded_verdicts": {
+          "pldb": "support",
+          "wikipedia": "support",
+          "pythondocs": "support",
+          "realpython": "support"
+        },
+        "ungrounded_verdicts": {
+          "pldb": "support",
+          "wikipedia": "support",
+          "pythondocs": "support",
+          "realpython": "support"
+        },
+        "grounded_summary": {
+          "n_resources_total": 4,
+          "n_support": 4,
+          "n_challenge": 0,
+          "n_insufficient": 0,
+          "n_no_rating": 0,
+          "evidence_coverage_pct": 100.0,
+          "conflicting": false,
+          "assessment_agreement_pct": 100.0,
+          "majority_verdict_among_evidenced": "support",
+          "overall_most_common_label": "support",
+          "overall_agreement_pct": 100.0
+        },
+        "ungrounded_summary": {
+          "n_resources_total": 4,
+          "n_support": 4,
+          "n_challenge": 0,
+          "n_insufficient": 0,
+          "n_no_rating": 0,
+          "evidence_coverage_pct": 100.0,
+          "conflicting": false,
+          "assessment_agreement_pct": 100.0,
+          "majority_verdict_among_evidenced": "support",
+          "overall_most_common_label": "support",
+          "overall_agreement_pct": 100.0
+        },
+        "changed_by_grounding": {
+          "pldb": false,
+          "wikipedia": false,
+          "pythondocs": false,
+          "realpython": false
+        }
+      },
+      "abox_statictyping": {
+        "axiom": "Python supports StaticTyping (ABox)",
+        "grounded_verdicts": {
+          "pldb": "support",
+          "wikipedia": "support",
+          "pythondocs": "support",
+          "realpython": "support"
+        },
+        "ungrounded_verdicts": {
+          "pldb": "support",
+          "wikipedia": "challenge",
+          "pythondocs": "support",
+          "realpython": "support"
+        },
+        "grounded_summary": {
+          "n_resources_total": 4,
+          "n_support": 4,
+          "n_challenge": 0,
+          "n_insufficient": 0,
+          "n_no_rating": 0,
+          "evidence_coverage_pct": 100.0,
+          "conflicting": false,
+          "assessment_agreement_pct": 100.0,
+          "majority_verdict_among_evidenced": "support",
+          "overall_most_common_label": "support",
+          "overall_agreement_pct": 100.0
+        },
+        "ungrounded_summary": {
+          "n_resources_total": 4,
+          "n_support": 3,
+          "n_challenge": 1,
+          "n_insufficient": 0,
+          "n_no_rating": 0,
+          "evidence_coverage_pct": 100.0,
+          "conflicting": true,
+          "assessment_agreement_pct": 75.0,
+          "majority_verdict_among_evidenced": "support",
+          "overall_most_common_label": "support",
+          "overall_agreement_pct": 75.0
+        },
+        "changed_by_grounding": {
+          "pldb": false,
+          "wikipedia": true,
+          "pythondocs": false,
+          "realpython": false
+        }
+      },
+      "abox_generators": {
+        "axiom": "Python supports Generators (ABox)",
+        "grounded_verdicts": {
+          "pldb": "support",
+          "wikipedia": "support",
+          "pythondocs": "support",
+          "realpython": "support"
+        },
+        "ungrounded_verdicts": {
+          "pldb": "support",
+          "wikipedia": "support",
+          "pythondocs": "support",
+          "realpython": "support"
+        },
+        "grounded_summary": {
+          "n_resources_total": 4,
+          "n_support": 4,
+          "n_challenge": 0,
+          "n_insufficient": 0,
+          "n_no_rating": 0,
+          "evidence_coverage_pct": 100.0,
+          "conflicting": false,
+          "assessment_agreement_pct": 100.0,
+          "majority_verdict_among_evidenced": "support",
+          "overall_most_common_label": "support",
+          "overall_agreement_pct": 100.0
+        },
+        "ungrounded_summary": {
+          "n_resources_total": 4,
+          "n_support": 4,
+          "n_challenge": 0,
+          "n_insufficient": 0,
+          "n_no_rating": 0,
+          "evidence_coverage_pct": 100.0,
+          "conflicting": false,
+          "assessment_agreement_pct": 100.0,
+          "majority_verdict_among_evidenced": "support",
+          "overall_most_common_label": "support",
+          "overall_agreement_pct": 100.0
+        },
+        "changed_by_grounding": {
+          "pldb": false,
+          "wikipedia": false,
+          "pythondocs": false,
+          "realpython": false
+        }
+      },
+      "tbox_exceptions_errorhandling": {
+        "axiom": "Exceptions relatedTo ErrorHandling (TBox)",
+        "grounded_verdicts": {
+          "pldb": "insufficient",
+          "wikipedia": "insufficient",
+          "pythondocs": "insufficient",
+          "realpython": "insufficient"
+        },
+        "ungrounded_verdicts": {
+          "pldb": "insufficient",
+          "wikipedia": "insufficient",
+          "pythondocs": "insufficient",
+          "realpython": "support"
+        },
+        "grounded_summary": {
+          "n_resources_total": 4,
+          "n_support": 0,
+          "n_challenge": 0,
+          "n_insufficient": 4,
+          "n_no_rating": 0,
+          "evidence_coverage_pct": 0.0,
+          "conflicting": false,
+          "assessment_agreement_pct": null,
+          "majority_verdict_among_evidenced": null,
+          "overall_most_common_label": "insufficient",
+          "overall_agreement_pct": 100.0
+        },
+        "ungrounded_summary": {
+          "n_resources_total": 4,
+          "n_support": 1,
+          "n_challenge": 0,
+          "n_insufficient": 3,
+          "n_no_rating": 0,
+          "evidence_coverage_pct": 25.0,
+          "conflicting": false,
+          "assessment_agreement_pct": 100.0,
+          "majority_verdict_among_evidenced": "support",
+          "overall_most_common_label": "insufficient",
+          "overall_agreement_pct": 75.0
+        },
+        "changed_by_grounding": {
+          "pldb": false,
+          "wikipedia": false,
+          "pythondocs": false,
+          "realpython": true
+        }
+      },
+      "tbox_closures_functions": {
+        "axiom": "Closures relatedTo Functions (TBox)",
+        "grounded_verdicts": {
+          "pldb": "insufficient",
+          "wikipedia": "insufficient",
+          "pythondocs": "support",
+          "realpython": "insufficient"
+        },
+        "ungrounded_verdicts": {
+          "pldb": "insufficient",
+          "wikipedia": "insufficient",
+          "pythondocs": "challenge",
+          "realpython": "insufficient"
+        },
+        "grounded_summary": {
+          "n_resources_total": 4,
+          "n_support": 1,
+          "n_challenge": 0,
+          "n_insufficient": 3,
+          "n_no_rating": 0,
+          "evidence_coverage_pct": 25.0,
+          "conflicting": false,
+          "assessment_agreement_pct": 100.0,
+          "majority_verdict_among_evidenced": "support",
+          "overall_most_common_label": "insufficient",
+          "overall_agreement_pct": 75.0
+        },
+        "ungrounded_summary": {
+          "n_resources_total": 4,
+          "n_support": 0,
+          "n_challenge": 1,
+          "n_insufficient": 3,
+          "n_no_rating": 0,
+          "evidence_coverage_pct": 25.0,
+          "conflicting": false,
+          "assessment_agreement_pct": 100.0,
+          "majority_verdict_among_evidenced": "challenge",
+          "overall_most_common_label": "insufficient",
+          "overall_agreement_pct": 75.0
+        },
+        "changed_by_grounding": {
+          "pldb": false,
+          "wikipedia": false,
+          "pythondocs": true,
+          "realpython": false
+        }
+      },
+      "tbox_statictyping_typesystem": {
+        "axiom": "StaticTyping relatedTo TypeSystem (TBox)",
+        "grounded_verdicts": {
+          "pldb": "insufficient",
+          "wikipedia": "insufficient",
+          "pythondocs": "insufficient",
+          "realpython": "insufficient"
+        },
+        "ungrounded_verdicts": {
+          "pldb": "insufficient",
+          "wikipedia": "insufficient",
+          "pythondocs": "insufficient",
+          "realpython": "insufficient"
+        },
+        "grounded_summary": {
+          "n_resources_total": 4,
+          "n_support": 0,
+          "n_challenge": 0,
+          "n_insufficient": 4,
+          "n_no_rating": 0,
+          "evidence_coverage_pct": 0.0,
+          "conflicting": false,
+          "assessment_agreement_pct": null,
+          "majority_verdict_among_evidenced": null,
+          "overall_most_common_label": "insufficient",
+          "overall_agreement_pct": 100.0
+        },
+        "ungrounded_summary": {
+          "n_resources_total": 4,
+          "n_support": 0,
+          "n_challenge": 0,
+          "n_insufficient": 4,
+          "n_no_rating": 0,
+          "evidence_coverage_pct": 0.0,
+          "conflicting": false,
+          "assessment_agreement_pct": null,
+          "majority_verdict_among_evidenced": null,
+          "overall_most_common_label": "insufficient",
+          "overall_agreement_pct": 100.0
+        },
+        "changed_by_grounding": {
+          "pldb": false,
+          "wikipedia": false,
+          "pythondocs": false,
+          "realpython": false
+        }
+      }
+    },
+    "grounded_extraction_accuracy_vs_curated": 0.8,
+    "ungrounded_extraction_accuracy_vs_curated": 0.8,
+    "grounded_override_rate": 0.1143,
+    "ungrounded_override_rate": 0.1429,
+    "n_axiom_resource_pairs": 28,
+    "n_verdicts_changed_by_grounding": 3,
+    "pct_verdicts_changed_by_grounding": 10.7,
+    "grounded_alpha_supplementary": 0.8556149732620322,
+    "ungrounded_alpha_supplementary": 0.6179245283018868
+  }
+}

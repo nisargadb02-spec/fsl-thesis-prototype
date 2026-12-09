@@ -1,0 +1,15 @@
+{
+  "resource": "Wikipedia",
+  "role": "external — encyclopaedic description",
+  "language": "Python",
+  "evidence_sourced": "live, 2026-11-09, from https://www.wikiwand.com/en/Python3 (a live mirror of the Wikipedia article 'Python (programming language)'; en.wikipedia.org itself could not be fetched directly in this environment)",
+  "axioms": {
+    "abox_exceptions": {"verdict": "support", "evidence": "\"The try statement, which allows exceptions raised in its attached code block to be caught and handled by except clauses.\" Also: \"Python 3.11 expanded exception handling functionality.\"", "source_url": "https://www.wikiwand.com/en/Python3"},
+    "abox_closures": {"verdict": "insufficient", "evidence": "The article discusses lambda expressions and functional tools but never uses the term 'closure' and does not describe lexical closures anywhere.", "source_url": "https://www.wikiwand.com/en/Python3"},
+    "abox_statictyping": {"verdict": "challenge", "evidence": "\"Python is dynamically type-checked and garbage-collected.\" Also: \"Python uses duck typing, and it has typed objects but untyped variable names.\" No caveat about optional static type-hint checking was present in the fetched text.", "source_url": "https://www.wikiwand.com/en/Python3"},
+    "abox_generators": {"verdict": "support", "evidence": "\"The yield statement, which returns a value from a generator function ... used to implement coroutines.\" Also discusses generators as lazy iterators.", "source_url": "https://www.wikiwand.com/en/Python3"},
+    "tbox_exceptions_errorhandling": {"verdict": "insufficient", "evidence": "The article mentions exception handling as a language feature but does not state a formal conceptual relationship between 'Exceptions' and 'ErrorHandling' as ontology concepts.", "source_url": "https://www.wikiwand.com/en/Python3"},
+    "tbox_closures_functions": {"verdict": "insufficient", "evidence": "Since closures are not discussed at all in the fetched text, no relationship between Closures and Functions can be assessed from this resource.", "source_url": "https://www.wikiwand.com/en/Python3"},
+    "tbox_statictyping_typesystem": {"verdict": "insufficient", "evidence": "The article states Python's typing behaviour (dynamic, duck-typed) but does not frame 'static typing' as a conceptual category within a broader 'type system' concept in the fetched text.", "source_url": "https://www.wikiwand.com/en/Python3"}
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "resource": "Baeldung",
+  "role": "external -- community technical resource (tutorials & reference, Java's rough equivalent of RealPython)",
+  "language": "Java",
+  "evidence_sourced": "live, 2026-11-17, from baeldung.com's Java tutorial articles",
+  "axioms": {
+    "abox_exceptions": {"verdict": "support", "evidence": "\"In this tutorial, we'll go through the basics of exception handling in Java as well as some of its gotchas.\" / \"Ultimately, exceptions are just Java objects with all of them extending from Throwable.\"", "source_url": "https://www.baeldung.com/java-exceptions"},
+    "abox_closures": {"verdict": "insufficient", "evidence": "This article covers Java 8 lambdas only as comparators for sorting (inline lambdas, method references, Comparator.comparing, etc.) and never discusses lambdas capturing variables from an enclosing scope, i.e. it does not address closures at all -- in contrast to the official Oracle Java Magazine article, which does.", "source_url": "https://www.baeldung.com/java-8-sort-lambda"},
+    "abox_statictyping": {"verdict": "support", "evidence": "\"For example, in Java, we have to define variables, giving them an explicit type\" -- given in direct contrast to a dynamically-typed language example in the same article.", "source_url": "https://www.baeldung.com/cs/programming-types-comparison"},
+    "abox_generators": {"verdict": "insufficient", "evidence": "This article covers only the Iterable and Iterator interfaces (\"we'll look at the usage of Iterable and Iterator interfaces in Java and the differences between them\") and never mentions generator functions or a yield-style construct.", "source_url": "https://www.baeldung.com/java-iterator-vs-iterable"},
+    "tbox_exceptions_errorhandling": {"verdict": "insufficient", "evidence": "The exceptions tutorial explains the mechanism and class hierarchy but does not formally assert 'Exceptions relatedTo ErrorHandling' as an ontology-style relationship.", "source_url": "https://www.baeldung.com/java-exceptions"},
+    "tbox_closures_functions": {"verdict": "insufficient", "evidence": "Closures are not discussed in this article at all, so no relationship between 'Closures' and 'Functions' is stated.", "source_url": "https://www.baeldung.com/java-8-sort-lambda"},
+    "tbox_statictyping_typesystem": {"verdict": "insufficient", "evidence": "The article compares static vs. dynamic typing in general terms but does not formally frame 'static typing' as a category within a broader 'type system' concept.", "source_url": "https://www.baeldung.com/cs/programming-types-comparison"}
+  }
+}

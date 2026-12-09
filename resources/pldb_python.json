@@ -1,0 +1,15 @@
+{
+  "resource": "PLDB",
+  "role": "external — structured per-language fields",
+  "language": "Python",
+  "evidence_sourced": "live, 2026-11-09, from https://pldb.io/concepts/python.html (confirmed via https://pldb.io/lists/top1000.html, Python ranked #3, slug 'python')",
+  "axioms": {
+    "abox_exceptions": {"verdict": "insufficient", "evidence": "PLDB's Python concept page has no dedicated exception-handling feature field. 'except', 'finally' and 'raise' appear only as keywords in its keyword list and code examples, not as a checked feature.", "source_url": "https://pldb.io/concepts/python.html"},
+    "abox_closures": {"verdict": "insufficient", "evidence": "PLDB's Python concept page has no closures field and does not mention closures anywhere on the page.", "source_url": "https://pldb.io/concepts/python.html"},
+    "abox_statictyping": {"verdict": "support", "evidence": "PLDB's feature list includes '[Static Typing](https://pldb.io/features/hasStaticTyping.html) ✓', with the note 'Optional, checkable using external type checkers like Mypy or Pyright.'", "source_url": "https://pldb.io/concepts/python.html"},
+    "abox_generators": {"verdict": "support", "evidence": "PLDB's feature list includes '[Generators](https://pldb.io/features/hasGenerators.html) ✓', linking to a page on Python generators.", "source_url": "https://pldb.io/concepts/python.html"},
+    "tbox_exceptions_errorhandling": {"verdict": "insufficient", "evidence": "PLDB stores only per-language boolean/field-style feature data (e.g. hasStaticTyping, hasGenerators); it has no construct for encoding conceptual relationships between concepts such as Exceptions and ErrorHandling.", "source_url": "https://pldb.io/concepts/python.html"},
+    "tbox_closures_functions": {"verdict": "insufficient", "evidence": "No PLDB field encodes conceptual relationships; PLDB's data model is feature-presence flags per language, not relational/ontological assertions.", "source_url": "https://pldb.io/concepts/python.html"},
+    "tbox_statictyping_typesystem": {"verdict": "insufficient", "evidence": "No PLDB field encodes conceptual relationships; PLDB's data model is feature-presence flags per language, not relational/ontological assertions.", "source_url": "https://pldb.io/concepts/python.html"}
+  }
+}

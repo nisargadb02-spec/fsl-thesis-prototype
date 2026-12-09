@@ -1,0 +1,37 @@
+{
+  "generated_utc": "2026-11-09T20:40:59.814892+00:00",
+  "language": "python",
+  "note": "REAL experiment: three real Claude price tiers, real token usage, real published per-token pricing. Cost figures are actual USD for this run, not illustrative units.",
+  "result": {
+    "budget": {
+      "model_name": "claude-haiku-5-5",
+      "cross_resource_krippendorff_alpha": 0.5170731707317073,
+      "extraction_accuracy_vs_curated": 0.9286,
+      "n_calls": 28,
+      "total_input_tokens": 18544,
+      "total_output_tokens": 3769,
+      "real_total_cost_usd": 0.003739,
+      "real_cost_per_call_usd": 0.000134
+    },
+    "mid": {
+      "model_name": "claude-haiku-4-5",
+      "cross_resource_krippendorff_alpha": 0.5734597156398105,
+      "extraction_accuracy_vs_curated": 0.6429,
+      "n_calls": 28,
+      "total_input_tokens": 12755,
+      "total_output_tokens": 2337,
+      "real_total_cost_usd": 0.02444,
+      "real_cost_per_call_usd": 0.000873
+    },
+    "frontier": {
+      "model_name": "claude-sonnet-5",
+      "cross_resource_krippendorff_alpha": 0.6000000000000001,
+      "extraction_accuracy_vs_curated": 1.0,
+      "n_calls": 28,
+      "total_input_tokens": 18488,
+      "total_output_tokens": 303,
+      "real_total_cost_usd": 0.040006,
+      "real_cost_per_call_usd": 0.001429
+    }
+  }
+}

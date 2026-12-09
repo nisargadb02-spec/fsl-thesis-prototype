@@ -1,0 +1,14 @@
+{
+  "resource": "FSL",
+  "role": "ontology (the thing being assessed, not an external arrow)",
+  "language": "Python",
+  "axioms": {
+    "abox_exceptions": {"verdict": "support", "evidence": "FSL: Python nativelySupports Exceptions."},
+    "abox_closures": {"verdict": "support", "evidence": "FSL: Python nativelySupports Closures."},
+    "abox_statictyping": {"verdict": "support", "evidence": "FSL: Python standardlySupports StaticTyping (via the typing module; not enforced at runtime)."},
+    "abox_generators": {"verdict": "support", "evidence": "FSL: Python nativelySupports Generators."},
+    "tbox_exceptions_errorhandling": {"verdict": "support", "evidence": "FSL: Exceptions relatedTo ErrorHandling."},
+    "tbox_closures_functions": {"verdict": "support", "evidence": "FSL: Closures relatedTo Functions (first-class functions)."},
+    "tbox_statictyping_typesystem": {"verdict": "support", "evidence": "FSL: StaticTyping relatedTo TypeSystem."}
+  }
+}

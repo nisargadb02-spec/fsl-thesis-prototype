@@ -1,0 +1,1564 @@
+{
+  "created_utc": "2026-11-29T20:08:39.866538+00:00",
+  "note": "Experiment 1 uses curated (hand-entered) ground-truth verdicts directly -- a real agreement computation over real resource positions. Experiments 2-4 run those verdicts through a SIMULATED noisy extractor (extractor.py), not an LLM, so their numbers demonstrate the methodology's mechanics, not an actual model's behaviour. See prototype.py docstring and README.md.",
+  "languages": [
+    "python",
+    "java"
+  ],
+  "results": {
+    "python": {
+      "ground_truth_table": {
+        "abox_exceptions": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "support",
+          "pythondocs": "support",
+          "realpython": "support"
+        },
+        "abox_closures": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "insufficient",
+          "pythondocs": "support",
+          "realpython": "support"
+        },
+        "abox_statictyping": {
+          "fsl": "support",
+          "pldb": "support",
+          "wikipedia": "challenge",
+          "pythondocs": "challenge",
+          "realpython": "challenge"
+        },
+        "abox_generators": {
+          "fsl": "support",
+          "pldb": "support",
+          "wikipedia": "support",
+          "pythondocs": "support",
+          "realpython": "support"
+        },
+        "tbox_exceptions_errorhandling": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "insufficient",
+          "pythondocs": "insufficient",
+          "realpython": "insufficient"
+        },
+        "tbox_closures_functions": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "insufficient",
+          "pythondocs": "insufficient",
+          "realpython": "insufficient"
+        },
+        "tbox_statictyping_typesystem": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "insufficient",
+          "pythondocs": "insufficient",
+          "realpython": "insufficient"
+        }
+      },
+      "experiment1_resource_agreement": {
+        "per_axiom": {
+          "abox_exceptions": {
+            "resource_verdicts": {
+              "fsl": "support",
+              "pldb": "insufficient",
+              "wikipedia": "support",
+              "pythondocs": "support",
+              "realpython": "support"
+            },
+            "external_percent_agreement": 0.5,
+            "summary": {
+              "n_resources_total": 4,
+              "n_support": 3,
+              "n_challenge": 0,
+              "n_insufficient": 1,
+              "n_no_rating": 0,
+              "evidence_coverage_pct": 75.0,
+              "conflicting": false,
+              "assessment_agreement_pct": 100.0,
+              "majority_verdict_among_evidenced": "support",
+              "overall_most_common_label": "support",
+              "overall_agreement_pct": 75.0
+            }
+          },
+          "abox_closures": {
+            "resource_verdicts": {
+              "fsl": "support",
+              "pldb": "insufficient",
+              "wikipedia": "insufficient",
+              "pythondocs": "support",
+              "realpython": "support"
+            },
+            "external_percent_agreement": 0.3333333333333333,
+            "summary": {
+              "n_resources_total": 4,
+              "n_support": 2,
+              "n_challenge": 0,
+              "n_insufficient": 2,
+              "n_no_rating": 0,
+              "evidence_coverage_pct": 50.0,
+              "conflicting": false,
+              "assessment_agreement_pct": 100.0,
+              "majority_verdict_among_evidenced": "support",
+              "overall_most_common_label": "insufficient",
+              "overall_agreement_pct": 50.0
+            }
+          },
+          "abox_statictyping": {
+            "resource_verdicts": {
+              "fsl": "support",
+              "pldb": "support",
+              "wikipedia": "challenge",
+              "pythondocs": "challenge",
+              "realpython": "challenge"
+            },
+            "external_percent_agreement": 0.5,
+            "summary": {
+              "n_resources_total": 4,
+              "n_support": 1,
+              "n_challenge": 3,
+              "n_insufficient": 0,
+              "n_no_rating": 0,
+              "evidence_coverage_pct": 100.0,
+              "conflicting": true,
+              "assessment_agreement_pct": 75.0,
+              "majority_verdict_among_evidenced": "challenge",
+              "overall_most_common_label": "challenge",
+              "overall_agreement_pct": 75.0
+            }
+          },
+          "abox_generators": {
+            "resource_verdicts": {
+              "fsl": "support",
+              "pldb": "support",
+              "wikipedia": "support",
+              "pythondocs": "support",
+              "realpython": "support"
+            },
+            "external_percent_agreement": 1.0,
+            "summary": {
+              "n_resources_total": 4,
+              "n_support": 4,
+              "n_challenge": 0,
+              "n_insufficient": 0,
+              "n_no_rating": 0,
+              "evidence_coverage_pct": 100.0,
+              "conflicting": false,
+              "assessment_agreement_pct": 100.0,
+              "majority_verdict_among_evidenced": "support",
+              "overall_most_common_label": "support",
+              "overall_agreement_pct": 100.0
+            }
+          },
+          "tbox_exceptions_errorhandling": {
+            "resource_verdicts": {
+              "fsl": "support",
+              "pldb": "insufficient",
+              "wikipedia": "insufficient",
+              "pythondocs": "insufficient",
+              "realpython": "insufficient"
+            },
+            "external_percent_agreement": 1.0,
+            "summary": {
+              "n_resources_total": 4,
+              "n_support": 0,
+              "n_challenge": 0,
+              "n_insufficient": 4,
+              "n_no_rating": 0,
+              "evidence_coverage_pct": 0.0,
+              "conflicting": false,
+              "assessment_agreement_pct": null,
+              "majority_verdict_among_evidenced": null,
+              "overall_most_common_label": "insufficient",
+              "overall_agreement_pct": 100.0
+            }
+          },
+          "tbox_closures_functions": {
+            "resource_verdicts": {
+              "fsl": "support",
+              "pldb": "insufficient",
+              "wikipedia": "insufficient",
+              "pythondocs": "insufficient",
+              "realpython": "insufficient"
+            },
+            "external_percent_agreement": 1.0,
+            "summary": {
+              "n_resources_total": 4,
+              "n_support": 0,
+              "n_challenge": 0,
+              "n_insufficient": 4,
+              "n_no_rating": 0,
+              "evidence_coverage_pct": 0.0,
+              "conflicting": false,
+              "assessment_agreement_pct": null,
+              "majority_verdict_among_evidenced": null,
+              "overall_most_common_label": "insufficient",
+              "overall_agreement_pct": 100.0
+            }
+          },
+          "tbox_statictyping_typesystem": {
+            "resource_verdicts": {
+              "fsl": "support",
+              "pldb": "insufficient",
+              "wikipedia": "insufficient",
+              "pythondocs": "insufficient",
+              "realpython": "insufficient"
+            },
+            "external_percent_agreement": 1.0,
+            "summary": {
+              "n_resources_total": 4,
+              "n_support": 0,
+              "n_challenge": 0,
+              "n_insufficient": 4,
+              "n_no_rating": 0,
+              "evidence_coverage_pct": 0.0,
+              "conflicting": false,
+              "assessment_agreement_pct": null,
+              "majority_verdict_among_evidenced": null,
+              "overall_most_common_label": "insufficient",
+              "overall_agreement_pct": 100.0
+            }
+          }
+        },
+        "overall_krippendorff_alpha_supplementary": 0.6000000000000001,
+        "pairwise_cohens_kappa_supplementary": {
+          "pldb_vs_wikipedia": 0.44000000000000006,
+          "pldb_vs_pythondocs": 0.25,
+          "pldb_vs_realpython": 0.25,
+          "wikipedia_vs_pythondocs": 0.7666666666666667,
+          "wikipedia_vs_realpython": 0.7666666666666667,
+          "pythondocs_vs_realpython": 1.0
+        }
+      },
+      "experiment2_repeated_run_stability": {
+        "model_used": "mid",
+        "n_runs": 8,
+        "per_axiom_resource": {
+          "abox_exceptions::pldb": {
+            "ground_truth": "insufficient",
+            "runs": [
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "abox_exceptions::wikipedia": {
+            "ground_truth": "support",
+            "runs": [
+              "support",
+              "insufficient",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support"
+            ],
+            "stability_pct_matching_majority": 87.5,
+            "flip_count": 1
+          },
+          "abox_exceptions::pythondocs": {
+            "ground_truth": "support",
+            "runs": [
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "abox_exceptions::realpython": {
+            "ground_truth": "support",
+            "runs": [
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "abox_closures::pldb": {
+            "ground_truth": "insufficient",
+            "runs": [
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "abox_closures::wikipedia": {
+            "ground_truth": "insufficient",
+            "runs": [
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "abox_closures::pythondocs": {
+            "ground_truth": "support",
+            "runs": [
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "abox_closures::realpython": {
+            "ground_truth": "support",
+            "runs": [
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "abox_statictyping::pldb": {
+            "ground_truth": "support",
+            "runs": [
+              "support",
+              "insufficient",
+              "support",
+              "support",
+              "insufficient",
+              "support",
+              "support",
+              "support"
+            ],
+            "stability_pct_matching_majority": 75.0,
+            "flip_count": 2
+          },
+          "abox_statictyping::wikipedia": {
+            "ground_truth": "challenge",
+            "runs": [
+              "challenge",
+              "challenge",
+              "challenge",
+              "challenge",
+              "challenge",
+              "challenge",
+              "challenge",
+              "challenge"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "abox_statictyping::pythondocs": {
+            "ground_truth": "challenge",
+            "runs": [
+              "challenge",
+              "challenge",
+              "challenge",
+              "challenge",
+              "challenge",
+              "challenge",
+              "challenge",
+              "challenge"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "abox_statictyping::realpython": {
+            "ground_truth": "challenge",
+            "runs": [
+              "challenge",
+              "challenge",
+              "challenge",
+              "challenge",
+              "challenge",
+              "insufficient",
+              "challenge",
+              "challenge"
+            ],
+            "stability_pct_matching_majority": 87.5,
+            "flip_count": 1
+          },
+          "abox_generators::pldb": {
+            "ground_truth": "support",
+            "runs": [
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "insufficient",
+              "support",
+              "support"
+            ],
+            "stability_pct_matching_majority": 87.5,
+            "flip_count": 1
+          },
+          "abox_generators::wikipedia": {
+            "ground_truth": "support",
+            "runs": [
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "abox_generators::pythondocs": {
+            "ground_truth": "support",
+            "runs": [
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "abox_generators::realpython": {
+            "ground_truth": "support",
+            "runs": [
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "tbox_exceptions_errorhandling::pldb": {
+            "ground_truth": "insufficient",
+            "runs": [
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "tbox_exceptions_errorhandling::wikipedia": {
+            "ground_truth": "insufficient",
+            "runs": [
+              "insufficient",
+              "challenge",
+              "challenge",
+              "challenge",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient"
+            ],
+            "stability_pct_matching_majority": 62.5,
+            "flip_count": 3
+          },
+          "tbox_exceptions_errorhandling::pythondocs": {
+            "ground_truth": "insufficient",
+            "runs": [
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "tbox_exceptions_errorhandling::realpython": {
+            "ground_truth": "insufficient",
+            "runs": [
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "tbox_closures_functions::pldb": {
+            "ground_truth": "insufficient",
+            "runs": [
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "tbox_closures_functions::wikipedia": {
+            "ground_truth": "insufficient",
+            "runs": [
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "tbox_closures_functions::pythondocs": {
+            "ground_truth": "insufficient",
+            "runs": [
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "tbox_closures_functions::realpython": {
+            "ground_truth": "insufficient",
+            "runs": [
+              "challenge",
+              "insufficient",
+              "insufficient",
+              "support",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient"
+            ],
+            "stability_pct_matching_majority": 75.0,
+            "flip_count": 2
+          },
+          "tbox_statictyping_typesystem::pldb": {
+            "ground_truth": "insufficient",
+            "runs": [
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "tbox_statictyping_typesystem::wikipedia": {
+            "ground_truth": "insufficient",
+            "runs": [
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "tbox_statictyping_typesystem::pythondocs": {
+            "ground_truth": "insufficient",
+            "runs": [
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "tbox_statictyping_typesystem::realpython": {
+            "ground_truth": "insufficient",
+            "runs": [
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          }
+        },
+        "average_stability_pct": 95.5
+      },
+      "experiment3_configuration_effects": {
+        "grounded": {
+          "krippendorff_alpha": 0.49116309642070355,
+          "extraction_accuracy_vs_ground_truth": 0.95,
+          "n_runs_averaged": 10,
+          "example_predicted_table": {
+            "abox_exceptions": {
+              "pldb": "insufficient",
+              "wikipedia": "support",
+              "pythondocs": "support",
+              "realpython": "support"
+            },
+            "abox_closures": {
+              "pldb": "insufficient",
+              "wikipedia": "insufficient",
+              "pythondocs": "support",
+              "realpython": "support"
+            },
+            "abox_statictyping": {
+              "pldb": "support",
+              "wikipedia": "challenge",
+              "pythondocs": "challenge",
+              "realpython": "challenge"
+            },
+            "abox_generators": {
+              "pldb": "support",
+              "wikipedia": "support",
+              "pythondocs": "support",
+              "realpython": "support"
+            },
+            "tbox_exceptions_errorhandling": {
+              "pldb": "insufficient",
+              "wikipedia": "insufficient",
+              "pythondocs": "insufficient",
+              "realpython": "insufficient"
+            },
+            "tbox_closures_functions": {
+              "pldb": "insufficient",
+              "wikipedia": "insufficient",
+              "pythondocs": "insufficient",
+              "realpython": "insufficient"
+            },
+            "tbox_statictyping_typesystem": {
+              "pldb": "insufficient",
+              "wikipedia": "insufficient",
+              "pythondocs": "insufficient",
+              "realpython": "insufficient"
+            }
+          }
+        },
+        "ungrounded": {
+          "krippendorff_alpha": 0.36172313162405373,
+          "extraction_accuracy_vs_ground_truth": 0.875,
+          "n_runs_averaged": 10,
+          "example_predicted_table": {
+            "abox_exceptions": {
+              "pldb": "insufficient",
+              "wikipedia": "support",
+              "pythondocs": "support",
+              "realpython": "support"
+            },
+            "abox_closures": {
+              "pldb": "insufficient",
+              "wikipedia": "insufficient",
+              "pythondocs": "support",
+              "realpython": "support"
+            },
+            "abox_statictyping": {
+              "pldb": "support",
+              "wikipedia": "challenge",
+              "pythondocs": "challenge",
+              "realpython": "challenge"
+            },
+            "abox_generators": {
+              "pldb": "support",
+              "wikipedia": "support",
+              "pythondocs": "support",
+              "realpython": "support"
+            },
+            "tbox_exceptions_errorhandling": {
+              "pldb": "insufficient",
+              "wikipedia": "insufficient",
+              "pythondocs": "insufficient",
+              "realpython": "insufficient"
+            },
+            "tbox_closures_functions": {
+              "pldb": "insufficient",
+              "wikipedia": "insufficient",
+              "pythondocs": "support",
+              "realpython": "insufficient"
+            },
+            "tbox_statictyping_typesystem": {
+              "pldb": "insufficient",
+              "wikipedia": "insufficient",
+              "pythondocs": "insufficient",
+              "realpython": "insufficient"
+            }
+          }
+        }
+      },
+      "experiment4_model_cost_comparison": {
+        "frontier": {
+          "cross_resource_krippendorff_alpha": 0.5755233321391041,
+          "n_runs_averaged_for_alpha": 10,
+          "cost_per_call": 1.0,
+          "total_cost_this_run": 28.0,
+          "n_calls": 28
+        },
+        "mid": {
+          "cross_resource_krippendorff_alpha": 0.49116309642070355,
+          "n_runs_averaged_for_alpha": 10,
+          "cost_per_call": 0.18,
+          "total_cost_this_run": 5.04,
+          "n_calls": 28
+        },
+        "budget": {
+          "cross_resource_krippendorff_alpha": 0.32838776716499607,
+          "n_runs_averaged_for_alpha": 10,
+          "cost_per_call": 0.03,
+          "total_cost_this_run": 0.84,
+          "n_calls": 28
+        }
+      }
+    },
+    "java": {
+      "ground_truth_table": {
+        "abox_exceptions": {
+          "fsl": "support",
+          "pldb": "support",
+          "wikipedia": "insufficient",
+          "pythondocs": "support",
+          "realpython": "support"
+        },
+        "abox_closures": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "insufficient",
+          "pythondocs": "support",
+          "realpython": "insufficient"
+        },
+        "abox_statictyping": {
+          "fsl": "support",
+          "pldb": "support",
+          "wikipedia": "support",
+          "pythondocs": "support",
+          "realpython": "support"
+        },
+        "abox_generators": {
+          "fsl": "challenge",
+          "pldb": "insufficient",
+          "wikipedia": "insufficient",
+          "pythondocs": "insufficient",
+          "realpython": "insufficient"
+        },
+        "tbox_exceptions_errorhandling": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "insufficient",
+          "pythondocs": "insufficient",
+          "realpython": "insufficient"
+        },
+        "tbox_closures_functions": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "insufficient",
+          "pythondocs": "insufficient",
+          "realpython": "insufficient"
+        },
+        "tbox_statictyping_typesystem": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "insufficient",
+          "pythondocs": "insufficient",
+          "realpython": "insufficient"
+        }
+      },
+      "experiment1_resource_agreement": {
+        "per_axiom": {
+          "abox_exceptions": {
+            "resource_verdicts": {
+              "fsl": "support",
+              "pldb": "support",
+              "wikipedia": "insufficient",
+              "pythondocs": "support",
+              "realpython": "support"
+            },
+            "external_percent_agreement": 0.5,
+            "summary": {
+              "n_resources_total": 4,
+              "n_support": 3,
+              "n_challenge": 0,
+              "n_insufficient": 1,
+              "n_no_rating": 0,
+              "evidence_coverage_pct": 75.0,
+              "conflicting": false,
+              "assessment_agreement_pct": 100.0,
+              "majority_verdict_among_evidenced": "support",
+              "overall_most_common_label": "support",
+              "overall_agreement_pct": 75.0
+            }
+          },
+          "abox_closures": {
+            "resource_verdicts": {
+              "fsl": "support",
+              "pldb": "insufficient",
+              "wikipedia": "insufficient",
+              "pythondocs": "support",
+              "realpython": "insufficient"
+            },
+            "external_percent_agreement": 0.5,
+            "summary": {
+              "n_resources_total": 4,
+              "n_support": 1,
+              "n_challenge": 0,
+              "n_insufficient": 3,
+              "n_no_rating": 0,
+              "evidence_coverage_pct": 25.0,
+              "conflicting": false,
+              "assessment_agreement_pct": 100.0,
+              "majority_verdict_among_evidenced": "support",
+              "overall_most_common_label": "insufficient",
+              "overall_agreement_pct": 75.0
+            }
+          },
+          "abox_statictyping": {
+            "resource_verdicts": {
+              "fsl": "support",
+              "pldb": "support",
+              "wikipedia": "support",
+              "pythondocs": "support",
+              "realpython": "support"
+            },
+            "external_percent_agreement": 1.0,
+            "summary": {
+              "n_resources_total": 4,
+              "n_support": 4,
+              "n_challenge": 0,
+              "n_insufficient": 0,
+              "n_no_rating": 0,
+              "evidence_coverage_pct": 100.0,
+              "conflicting": false,
+              "assessment_agreement_pct": 100.0,
+              "majority_verdict_among_evidenced": "support",
+              "overall_most_common_label": "support",
+              "overall_agreement_pct": 100.0
+            }
+          },
+          "abox_generators": {
+            "resource_verdicts": {
+              "fsl": "challenge",
+              "pldb": "insufficient",
+              "wikipedia": "insufficient",
+              "pythondocs": "insufficient",
+              "realpython": "insufficient"
+            },
+            "external_percent_agreement": 1.0,
+            "summary": {
+              "n_resources_total": 4,
+              "n_support": 0,
+              "n_challenge": 0,
+              "n_insufficient": 4,
+              "n_no_rating": 0,
+              "evidence_coverage_pct": 0.0,
+              "conflicting": false,
+              "assessment_agreement_pct": null,
+              "majority_verdict_among_evidenced": null,
+              "overall_most_common_label": "insufficient",
+              "overall_agreement_pct": 100.0
+            }
+          },
+          "tbox_exceptions_errorhandling": {
+            "resource_verdicts": {
+              "fsl": "support",
+              "pldb": "insufficient",
+              "wikipedia": "insufficient",
+              "pythondocs": "insufficient",
+              "realpython": "insufficient"
+            },
+            "external_percent_agreement": 1.0,
+            "summary": {
+              "n_resources_total": 4,
+              "n_support": 0,
+              "n_challenge": 0,
+              "n_insufficient": 4,
+              "n_no_rating": 0,
+              "evidence_coverage_pct": 0.0,
+              "conflicting": false,
+              "assessment_agreement_pct": null,
+              "majority_verdict_among_evidenced": null,
+              "overall_most_common_label": "insufficient",
+              "overall_agreement_pct": 100.0
+            }
+          },
+          "tbox_closures_functions": {
+            "resource_verdicts": {
+              "fsl": "support",
+              "pldb": "insufficient",
+              "wikipedia": "insufficient",
+              "pythondocs": "insufficient",
+              "realpython": "insufficient"
+            },
+            "external_percent_agreement": 1.0,
+            "summary": {
+              "n_resources_total": 4,
+              "n_support": 0,
+              "n_challenge": 0,
+              "n_insufficient": 4,
+              "n_no_rating": 0,
+              "evidence_coverage_pct": 0.0,
+              "conflicting": false,
+              "assessment_agreement_pct": null,
+              "majority_verdict_among_evidenced": null,
+              "overall_most_common_label": "insufficient",
+              "overall_agreement_pct": 100.0
+            }
+          },
+          "tbox_statictyping_typesystem": {
+            "resource_verdicts": {
+              "fsl": "support",
+              "pldb": "insufficient",
+              "wikipedia": "insufficient",
+              "pythondocs": "insufficient",
+              "realpython": "insufficient"
+            },
+            "external_percent_agreement": 1.0,
+            "summary": {
+              "n_resources_total": 4,
+              "n_support": 0,
+              "n_challenge": 0,
+              "n_insufficient": 4,
+              "n_no_rating": 0,
+              "evidence_coverage_pct": 0.0,
+              "conflicting": false,
+              "assessment_agreement_pct": null,
+              "majority_verdict_among_evidenced": null,
+              "overall_most_common_label": "insufficient",
+              "overall_agreement_pct": 100.0
+            }
+          }
+        },
+        "overall_krippendorff_alpha_supplementary": 0.6625,
+        "pairwise_cohens_kappa_supplementary": {
+          "pldb_vs_wikipedia": 0.5882352941176469,
+          "pldb_vs_pythondocs": 0.6956521739130433,
+          "pldb_vs_realpython": 1.0,
+          "wikipedia_vs_pythondocs": 0.36363636363636376,
+          "wikipedia_vs_realpython": 0.5882352941176469,
+          "pythondocs_vs_realpython": 0.6956521739130433
+        }
+      },
+      "experiment2_repeated_run_stability": {
+        "model_used": "mid",
+        "n_runs": 8,
+        "per_axiom_resource": {
+          "abox_exceptions::pldb": {
+            "ground_truth": "support",
+            "runs": [
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "abox_exceptions::wikipedia": {
+            "ground_truth": "insufficient",
+            "runs": [
+              "insufficient",
+              "challenge",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient"
+            ],
+            "stability_pct_matching_majority": 87.5,
+            "flip_count": 1
+          },
+          "abox_exceptions::pythondocs": {
+            "ground_truth": "support",
+            "runs": [
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "abox_exceptions::realpython": {
+            "ground_truth": "support",
+            "runs": [
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "abox_closures::pldb": {
+            "ground_truth": "insufficient",
+            "runs": [
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "abox_closures::wikipedia": {
+            "ground_truth": "insufficient",
+            "runs": [
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "abox_closures::pythondocs": {
+            "ground_truth": "support",
+            "runs": [
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "abox_closures::realpython": {
+            "ground_truth": "insufficient",
+            "runs": [
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "abox_statictyping::pldb": {
+            "ground_truth": "support",
+            "runs": [
+              "support",
+              "insufficient",
+              "support",
+              "support",
+              "insufficient",
+              "support",
+              "support",
+              "support"
+            ],
+            "stability_pct_matching_majority": 75.0,
+            "flip_count": 2
+          },
+          "abox_statictyping::wikipedia": {
+            "ground_truth": "support",
+            "runs": [
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "abox_statictyping::pythondocs": {
+            "ground_truth": "support",
+            "runs": [
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "support"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "abox_statictyping::realpython": {
+            "ground_truth": "support",
+            "runs": [
+              "support",
+              "support",
+              "support",
+              "support",
+              "support",
+              "insufficient",
+              "support",
+              "support"
+            ],
+            "stability_pct_matching_majority": 87.5,
+            "flip_count": 1
+          },
+          "abox_generators::pldb": {
+            "ground_truth": "insufficient",
+            "runs": [
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "challenge",
+              "insufficient",
+              "insufficient"
+            ],
+            "stability_pct_matching_majority": 87.5,
+            "flip_count": 1
+          },
+          "abox_generators::wikipedia": {
+            "ground_truth": "insufficient",
+            "runs": [
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "abox_generators::pythondocs": {
+            "ground_truth": "insufficient",
+            "runs": [
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "abox_generators::realpython": {
+            "ground_truth": "insufficient",
+            "runs": [
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "tbox_exceptions_errorhandling::pldb": {
+            "ground_truth": "insufficient",
+            "runs": [
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "tbox_exceptions_errorhandling::wikipedia": {
+            "ground_truth": "insufficient",
+            "runs": [
+              "insufficient",
+              "challenge",
+              "challenge",
+              "challenge",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient"
+            ],
+            "stability_pct_matching_majority": 62.5,
+            "flip_count": 3
+          },
+          "tbox_exceptions_errorhandling::pythondocs": {
+            "ground_truth": "insufficient",
+            "runs": [
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "tbox_exceptions_errorhandling::realpython": {
+            "ground_truth": "insufficient",
+            "runs": [
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "tbox_closures_functions::pldb": {
+            "ground_truth": "insufficient",
+            "runs": [
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "tbox_closures_functions::wikipedia": {
+            "ground_truth": "insufficient",
+            "runs": [
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "tbox_closures_functions::pythondocs": {
+            "ground_truth": "insufficient",
+            "runs": [
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "tbox_closures_functions::realpython": {
+            "ground_truth": "insufficient",
+            "runs": [
+              "challenge",
+              "insufficient",
+              "insufficient",
+              "support",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient"
+            ],
+            "stability_pct_matching_majority": 75.0,
+            "flip_count": 2
+          },
+          "tbox_statictyping_typesystem::pldb": {
+            "ground_truth": "insufficient",
+            "runs": [
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "tbox_statictyping_typesystem::wikipedia": {
+            "ground_truth": "insufficient",
+            "runs": [
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "tbox_statictyping_typesystem::pythondocs": {
+            "ground_truth": "insufficient",
+            "runs": [
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          },
+          "tbox_statictyping_typesystem::realpython": {
+            "ground_truth": "insufficient",
+            "runs": [
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient",
+              "insufficient"
+            ],
+            "stability_pct_matching_majority": 100.0,
+            "flip_count": 0
+          }
+        },
+        "average_stability_pct": 95.5
+      },
+      "experiment3_configuration_effects": {
+        "grounded": {
+          "krippendorff_alpha": 0.4944648995906905,
+          "extraction_accuracy_vs_ground_truth": 0.95,
+          "n_runs_averaged": 10,
+          "example_predicted_table": {
+            "abox_exceptions": {
+              "pldb": "support",
+              "wikipedia": "insufficient",
+              "pythondocs": "support",
+              "realpython": "support"
+            },
+            "abox_closures": {
+              "pldb": "insufficient",
+              "wikipedia": "insufficient",
+              "pythondocs": "support",
+              "realpython": "insufficient"
+            },
+            "abox_statictyping": {
+              "pldb": "support",
+              "wikipedia": "support",
+              "pythondocs": "support",
+              "realpython": "support"
+            },
+            "abox_generators": {
+              "pldb": "insufficient",
+              "wikipedia": "insufficient",
+              "pythondocs": "insufficient",
+              "realpython": "insufficient"
+            },
+            "tbox_exceptions_errorhandling": {
+              "pldb": "insufficient",
+              "wikipedia": "insufficient",
+              "pythondocs": "insufficient",
+              "realpython": "insufficient"
+            },
+            "tbox_closures_functions": {
+              "pldb": "insufficient",
+              "wikipedia": "insufficient",
+              "pythondocs": "insufficient",
+              "realpython": "insufficient"
+            },
+            "tbox_statictyping_typesystem": {
+              "pldb": "insufficient",
+              "wikipedia": "insufficient",
+              "pythondocs": "insufficient",
+              "realpython": "insufficient"
+            }
+          }
+        },
+        "ungrounded": {
+          "krippendorff_alpha": 0.34099318082425817,
+          "extraction_accuracy_vs_ground_truth": 0.875,
+          "n_runs_averaged": 10,
+          "example_predicted_table": {
+            "abox_exceptions": {
+              "pldb": "support",
+              "wikipedia": "insufficient",
+              "pythondocs": "support",
+              "realpython": "support"
+            },
+            "abox_closures": {
+              "pldb": "insufficient",
+              "wikipedia": "insufficient",
+              "pythondocs": "support",
+              "realpython": "insufficient"
+            },
+            "abox_statictyping": {
+              "pldb": "support",
+              "wikipedia": "support",
+              "pythondocs": "support",
+              "realpython": "support"
+            },
+            "abox_generators": {
+              "pldb": "insufficient",
+              "wikipedia": "insufficient",
+              "pythondocs": "insufficient",
+              "realpython": "insufficient"
+            },
+            "tbox_exceptions_errorhandling": {
+              "pldb": "insufficient",
+              "wikipedia": "insufficient",
+              "pythondocs": "insufficient",
+              "realpython": "insufficient"
+            },
+            "tbox_closures_functions": {
+              "pldb": "insufficient",
+              "wikipedia": "insufficient",
+              "pythondocs": "support",
+              "realpython": "insufficient"
+            },
+            "tbox_statictyping_typesystem": {
+              "pldb": "insufficient",
+              "wikipedia": "insufficient",
+              "pythondocs": "insufficient",
+              "realpython": "insufficient"
+            }
+          }
+        }
+      },
+      "experiment4_model_cost_comparison": {
+        "frontier": {
+          "cross_resource_krippendorff_alpha": 0.6118017659343535,
+          "n_runs_averaged_for_alpha": 10,
+          "cost_per_call": 1.0,
+          "total_cost_this_run": 28.0,
+          "n_calls": 28
+        },
+        "mid": {
+          "cross_resource_krippendorff_alpha": 0.4944648995906905,
+          "n_runs_averaged_for_alpha": 10,
+          "cost_per_call": 0.18,
+          "total_cost_this_run": 5.04,
+          "n_calls": 28
+        },
+        "budget": {
+          "cross_resource_krippendorff_alpha": 0.308578125296671,
+          "n_runs_averaged_for_alpha": 10,
+          "cost_per_call": 0.03,
+          "total_cost_this_run": 0.84,
+          "n_calls": 28
+        }
+      }
+    }
+  }
+}

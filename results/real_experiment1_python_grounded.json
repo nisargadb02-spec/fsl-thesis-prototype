@@ -1,0 +1,242 @@
+{
+  "generated_utc": "2026-11-09T12:15:59.177976+00:00",
+  "language": "python",
+  "note": "REAL experiment: verdicts extracted by an actual Claude API call, blind to the curated ground truth. Compare against results/prototype_results.json's experiment1 (curated-verdict version) and the simulated Experiments 2-4.",
+  "result": {
+    "model_used": "claude-haiku-4-5",
+    "grounding_required": true,
+    "per_axiom": {
+      "abox_exceptions": {
+        "model_verdicts": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "support",
+          "pythondocs": "support",
+          "realpython": "support"
+        },
+        "curated_verdicts": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "support",
+          "pythondocs": "support",
+          "realpython": "support"
+        },
+        "external_percent_agreement": 0.5,
+        "summary": {
+          "n_resources_total": 4,
+          "n_support": 3,
+          "n_challenge": 0,
+          "n_insufficient": 1,
+          "n_no_rating": 0,
+          "evidence_coverage_pct": 75.0,
+          "conflicting": false,
+          "assessment_agreement_pct": 100.0,
+          "majority_verdict_among_evidenced": "support",
+          "overall_most_common_label": "support",
+          "overall_agreement_pct": 75.0
+        }
+      },
+      "abox_closures": {
+        "model_verdicts": {
+          "fsl": "support",
+          "pldb": "support",
+          "wikipedia": "insufficient",
+          "pythondocs": "support",
+          "realpython": "support"
+        },
+        "curated_verdicts": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "insufficient",
+          "pythondocs": "support",
+          "realpython": "support"
+        },
+        "external_percent_agreement": 0.5,
+        "summary": {
+          "n_resources_total": 4,
+          "n_support": 3,
+          "n_challenge": 0,
+          "n_insufficient": 1,
+          "n_no_rating": 0,
+          "evidence_coverage_pct": 75.0,
+          "conflicting": false,
+          "assessment_agreement_pct": 100.0,
+          "majority_verdict_among_evidenced": "support",
+          "overall_most_common_label": "support",
+          "overall_agreement_pct": 75.0
+        }
+      },
+      "abox_statictyping": {
+        "model_verdicts": {
+          "fsl": "support",
+          "pldb": "support",
+          "wikipedia": "support",
+          "pythondocs": "support",
+          "realpython": "support"
+        },
+        "curated_verdicts": {
+          "fsl": "support",
+          "pldb": "support",
+          "wikipedia": "challenge",
+          "pythondocs": "challenge",
+          "realpython": "challenge"
+        },
+        "external_percent_agreement": 1.0,
+        "summary": {
+          "n_resources_total": 4,
+          "n_support": 4,
+          "n_challenge": 0,
+          "n_insufficient": 0,
+          "n_no_rating": 0,
+          "evidence_coverage_pct": 100.0,
+          "conflicting": false,
+          "assessment_agreement_pct": 100.0,
+          "majority_verdict_among_evidenced": "support",
+          "overall_most_common_label": "support",
+          "overall_agreement_pct": 100.0
+        }
+      },
+      "abox_generators": {
+        "model_verdicts": {
+          "fsl": "support",
+          "pldb": "support",
+          "wikipedia": "support",
+          "pythondocs": "support",
+          "realpython": "support"
+        },
+        "curated_verdicts": {
+          "fsl": "support",
+          "pldb": "support",
+          "wikipedia": "support",
+          "pythondocs": "support",
+          "realpython": "support"
+        },
+        "external_percent_agreement": 1.0,
+        "summary": {
+          "n_resources_total": 4,
+          "n_support": 4,
+          "n_challenge": 0,
+          "n_insufficient": 0,
+          "n_no_rating": 0,
+          "evidence_coverage_pct": 100.0,
+          "conflicting": false,
+          "assessment_agreement_pct": 100.0,
+          "majority_verdict_among_evidenced": "support",
+          "overall_most_common_label": "support",
+          "overall_agreement_pct": 100.0
+        }
+      },
+      "tbox_exceptions_errorhandling": {
+        "model_verdicts": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "insufficient",
+          "pythondocs": "insufficient",
+          "realpython": "insufficient"
+        },
+        "curated_verdicts": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "insufficient",
+          "pythondocs": "insufficient",
+          "realpython": "insufficient"
+        },
+        "external_percent_agreement": 1.0,
+        "summary": {
+          "n_resources_total": 4,
+          "n_support": 0,
+          "n_challenge": 0,
+          "n_insufficient": 4,
+          "n_no_rating": 0,
+          "evidence_coverage_pct": 0.0,
+          "conflicting": false,
+          "assessment_agreement_pct": null,
+          "majority_verdict_among_evidenced": null,
+          "overall_most_common_label": "insufficient",
+          "overall_agreement_pct": 100.0
+        }
+      },
+      "tbox_closures_functions": {
+        "model_verdicts": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "insufficient",
+          "pythondocs": "insufficient",
+          "realpython": "insufficient"
+        },
+        "curated_verdicts": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "insufficient",
+          "pythondocs": "insufficient",
+          "realpython": "insufficient"
+        },
+        "external_percent_agreement": 1.0,
+        "summary": {
+          "n_resources_total": 4,
+          "n_support": 0,
+          "n_challenge": 0,
+          "n_insufficient": 4,
+          "n_no_rating": 0,
+          "evidence_coverage_pct": 0.0,
+          "conflicting": false,
+          "assessment_agreement_pct": null,
+          "majority_verdict_among_evidenced": null,
+          "overall_most_common_label": "insufficient",
+          "overall_agreement_pct": 100.0
+        }
+      },
+      "tbox_statictyping_typesystem": {
+        "model_verdicts": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "insufficient",
+          "pythondocs": "insufficient",
+          "realpython": "insufficient"
+        },
+        "curated_verdicts": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "insufficient",
+          "pythondocs": "insufficient",
+          "realpython": "insufficient"
+        },
+        "external_percent_agreement": 1.0,
+        "summary": {
+          "n_resources_total": 4,
+          "n_support": 0,
+          "n_challenge": 0,
+          "n_insufficient": 4,
+          "n_no_rating": 0,
+          "evidence_coverage_pct": 0.0,
+          "conflicting": false,
+          "assessment_agreement_pct": null,
+          "majority_verdict_among_evidenced": null,
+          "overall_most_common_label": "insufficient",
+          "overall_agreement_pct": 100.0
+        }
+      }
+    },
+    "overall_krippendorff_alpha_supplementary": 0.7244897959183674,
+    "pairwise_cohens_kappa_supplementary": {
+      "pldb_vs_wikipedia": 0.4166666666666668,
+      "pldb_vs_pythondocs": 0.7199999999999999,
+      "pldb_vs_realpython": 0.7199999999999999,
+      "wikipedia_vs_pythondocs": 0.7199999999999999,
+      "wikipedia_vs_realpython": 0.7199999999999999,
+      "pythondocs_vs_realpython": 1.0
+    },
+    "extraction_accuracy_vs_curated": 0.8857,
+    "n_calls": 35,
+    "grounding_overrides": [
+      {
+        "axiom": "Python supports Closures (ABox)",
+        "resource": "pldb",
+        "curated": "insufficient",
+        "model_said": "support",
+        "evidence": "PLDB's Python concept page has no closures field and does not mention closures anywhere on the page."
+      }
+    ],
+    "grounding_override_rate": 0.0286
+  }
+}

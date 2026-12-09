@@ -1,0 +1,15 @@
+{
+  "resource": "Wikipedia",
+  "role": "external -- encyclopaedic description",
+  "language": "Java",
+  "evidence_sourced": "live, 2026-11-17, from the Wikipedia/Wikiwand 'Java (programming language)' article",
+  "axioms": {
+    "abox_exceptions": {"verdict": "insufficient", "evidence": "A full-text search of the article for the word 'exception' returns no result -- the article's overview does not discuss exception handling at all.", "source_url": "https://www.wikiwand.com/en/Java_language"},
+    "abox_closures": {"verdict": "insufficient", "evidence": "The article lists 'functional' among Java's supported programming paradigms but does not use the words 'closure' or 'lambda' anywhere, and gives no further detail on what the functional paradigm support consists of.", "source_url": "https://www.wikiwand.com/en/Java_language"},
+    "abox_statictyping": {"verdict": "support", "evidence": "The article's infobox states Java's \"Typing discipline\" as: \"Static, strong, safe, nominative, manifest\".", "source_url": "https://www.wikiwand.com/en/Java_language"},
+    "abox_generators": {"verdict": "insufficient", "evidence": "A full-text search of the article for the words 'generator' and 'iterator' returns no result.", "source_url": "https://www.wikiwand.com/en/Java_language"},
+    "tbox_exceptions_errorhandling": {"verdict": "insufficient", "evidence": "The article is prose description, not an ontology-style assertion of conceptual relationships; it does not formally relate 'Exceptions' to 'ErrorHandling'.", "source_url": "https://www.wikiwand.com/en/Java_language"},
+    "tbox_closures_functions": {"verdict": "insufficient", "evidence": "No formal relation between 'Closures' and 'Functions' is stated; the topic of closures is not discussed at all in this article.", "source_url": "https://www.wikiwand.com/en/Java_language"},
+    "tbox_statictyping_typesystem": {"verdict": "insufficient", "evidence": "The infobox states the typing discipline as a label, but the article does not formally frame 'static typing' as a category within a broader 'type system' concept.", "source_url": "https://www.wikiwand.com/en/Java_language"}
+  }
+}

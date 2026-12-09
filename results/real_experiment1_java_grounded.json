@@ -1,0 +1,312 @@
+{
+  "generated_utc": "2026-11-29T20:19:09.829434+00:00",
+  "language": "java",
+  "note": "REAL experiment: verdicts extracted by an actual Claude API call, blind to the curated ground truth. Compare against results/prototype_results.json's experiment1 (curated-verdict version) and the simulated Experiments 2-4.",
+  "result": {
+    "model_used": "claude-haiku-4-5",
+    "grounding_required": true,
+    "per_axiom": {
+      "abox_exceptions": {
+        "model_verdicts": {
+          "fsl": "support",
+          "pldb": "support",
+          "wikipedia": "support",
+          "pythondocs": "support",
+          "realpython": "support"
+        },
+        "curated_verdicts": {
+          "fsl": "support",
+          "pldb": "support",
+          "wikipedia": "insufficient",
+          "pythondocs": "support",
+          "realpython": "support"
+        },
+        "external_percent_agreement": 1.0,
+        "summary": {
+          "n_resources_total": 4,
+          "n_support": 4,
+          "n_challenge": 0,
+          "n_insufficient": 0,
+          "n_no_rating": 0,
+          "evidence_coverage_pct": 100.0,
+          "conflicting": false,
+          "assessment_agreement_pct": 100.0,
+          "majority_verdict_among_evidenced": "support",
+          "overall_most_common_label": "support",
+          "overall_agreement_pct": 100.0
+        }
+      },
+      "abox_closures": {
+        "model_verdicts": {
+          "fsl": "support",
+          "pldb": "support",
+          "wikipedia": "support",
+          "pythondocs": "support",
+          "realpython": "support"
+        },
+        "curated_verdicts": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "insufficient",
+          "pythondocs": "support",
+          "realpython": "insufficient"
+        },
+        "external_percent_agreement": 1.0,
+        "summary": {
+          "n_resources_total": 4,
+          "n_support": 4,
+          "n_challenge": 0,
+          "n_insufficient": 0,
+          "n_no_rating": 0,
+          "evidence_coverage_pct": 100.0,
+          "conflicting": false,
+          "assessment_agreement_pct": 100.0,
+          "majority_verdict_among_evidenced": "support",
+          "overall_most_common_label": "support",
+          "overall_agreement_pct": 100.0
+        }
+      },
+      "abox_statictyping": {
+        "model_verdicts": {
+          "fsl": "support",
+          "pldb": "support",
+          "wikipedia": "support",
+          "pythondocs": "support",
+          "realpython": "support"
+        },
+        "curated_verdicts": {
+          "fsl": "support",
+          "pldb": "support",
+          "wikipedia": "support",
+          "pythondocs": "support",
+          "realpython": "support"
+        },
+        "external_percent_agreement": 1.0,
+        "summary": {
+          "n_resources_total": 4,
+          "n_support": 4,
+          "n_challenge": 0,
+          "n_insufficient": 0,
+          "n_no_rating": 0,
+          "evidence_coverage_pct": 100.0,
+          "conflicting": false,
+          "assessment_agreement_pct": 100.0,
+          "majority_verdict_among_evidenced": "support",
+          "overall_most_common_label": "support",
+          "overall_agreement_pct": 100.0
+        }
+      },
+      "abox_generators": {
+        "model_verdicts": {
+          "fsl": "support",
+          "pldb": "support",
+          "wikipedia": "support",
+          "pythondocs": "support",
+          "realpython": "support"
+        },
+        "curated_verdicts": {
+          "fsl": "challenge",
+          "pldb": "insufficient",
+          "wikipedia": "insufficient",
+          "pythondocs": "insufficient",
+          "realpython": "insufficient"
+        },
+        "external_percent_agreement": 1.0,
+        "summary": {
+          "n_resources_total": 4,
+          "n_support": 4,
+          "n_challenge": 0,
+          "n_insufficient": 0,
+          "n_no_rating": 0,
+          "evidence_coverage_pct": 100.0,
+          "conflicting": false,
+          "assessment_agreement_pct": 100.0,
+          "majority_verdict_among_evidenced": "support",
+          "overall_most_common_label": "support",
+          "overall_agreement_pct": 100.0
+        }
+      },
+      "tbox_exceptions_errorhandling": {
+        "model_verdicts": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "insufficient",
+          "pythondocs": "insufficient",
+          "realpython": "insufficient"
+        },
+        "curated_verdicts": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "insufficient",
+          "pythondocs": "insufficient",
+          "realpython": "insufficient"
+        },
+        "external_percent_agreement": 1.0,
+        "summary": {
+          "n_resources_total": 4,
+          "n_support": 0,
+          "n_challenge": 0,
+          "n_insufficient": 4,
+          "n_no_rating": 0,
+          "evidence_coverage_pct": 0.0,
+          "conflicting": false,
+          "assessment_agreement_pct": null,
+          "majority_verdict_among_evidenced": null,
+          "overall_most_common_label": "insufficient",
+          "overall_agreement_pct": 100.0
+        }
+      },
+      "tbox_closures_functions": {
+        "model_verdicts": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "insufficient",
+          "pythondocs": "support",
+          "realpython": "support"
+        },
+        "curated_verdicts": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "insufficient",
+          "pythondocs": "insufficient",
+          "realpython": "insufficient"
+        },
+        "external_percent_agreement": 0.3333333333333333,
+        "summary": {
+          "n_resources_total": 4,
+          "n_support": 2,
+          "n_challenge": 0,
+          "n_insufficient": 2,
+          "n_no_rating": 0,
+          "evidence_coverage_pct": 50.0,
+          "conflicting": false,
+          "assessment_agreement_pct": 100.0,
+          "majority_verdict_among_evidenced": "support",
+          "overall_most_common_label": "insufficient",
+          "overall_agreement_pct": 50.0
+        }
+      },
+      "tbox_statictyping_typesystem": {
+        "model_verdicts": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "insufficient",
+          "pythondocs": "insufficient",
+          "realpython": "challenge"
+        },
+        "curated_verdicts": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "insufficient",
+          "pythondocs": "insufficient",
+          "realpython": "insufficient"
+        },
+        "external_percent_agreement": 0.5,
+        "summary": {
+          "n_resources_total": 4,
+          "n_support": 0,
+          "n_challenge": 1,
+          "n_insufficient": 3,
+          "n_no_rating": 0,
+          "evidence_coverage_pct": 25.0,
+          "conflicting": false,
+          "assessment_agreement_pct": 100.0,
+          "majority_verdict_among_evidenced": "challenge",
+          "overall_most_common_label": "insufficient",
+          "overall_agreement_pct": 75.0
+        }
+      }
+    },
+    "overall_krippendorff_alpha_supplementary": 0.6666666666666666,
+    "pairwise_cohens_kappa_supplementary": {
+      "pldb_vs_wikipedia": 1.0,
+      "pldb_vs_pythondocs": 0.6956521739130433,
+      "pldb_vs_realpython": 0.4615384615384616,
+      "wikipedia_vs_pythondocs": 0.6956521739130433,
+      "wikipedia_vs_realpython": 0.4615384615384616,
+      "pythondocs_vs_realpython": 0.6818181818181817
+    },
+    "extraction_accuracy_vs_curated": 0.6571,
+    "n_calls": 35,
+    "grounding_overrides": [
+      {
+        "axiom": "Java supports Exceptions (ABox)",
+        "resource": "wikipedia",
+        "curated": "insufficient",
+        "model_said": "support",
+        "evidence": "A full-text search of the article for the word 'exception' returns no result -- the article's overview does not discuss exception handling at all."
+      },
+      {
+        "axiom": "Java supports Closures (ABox)",
+        "resource": "pldb",
+        "curated": "insufficient",
+        "model_said": "support",
+        "evidence": "PLDB's Java feature table does not list a \"Closures\" row at all -- the feature is simply absent from the page, not marked unsupported."
+      },
+      {
+        "axiom": "Java supports Closures (ABox)",
+        "resource": "wikipedia",
+        "curated": "insufficient",
+        "model_said": "support",
+        "evidence": "The article lists 'functional' among Java's supported programming paradigms but does not use the words 'closure' or 'lambda' anywhere, and gives no further detail on what the functional paradigm support consists of."
+      },
+      {
+        "axiom": "Java supports Closures (ABox)",
+        "resource": "realpython",
+        "curated": "insufficient",
+        "model_said": "support",
+        "evidence": "This article covers Java 8 lambdas only as comparators for sorting (inline lambdas, method references, Comparator.comparing, etc.) and never discusses lambdas capturing variables from an enclosing scope, i.e. it does not address closures at all -- in contrast to the official Oracle Java Magazine article, which does."
+      },
+      {
+        "axiom": "Java supports Generators (ABox)",
+        "resource": "pldb",
+        "curated": "insufficient",
+        "model_said": "support",
+        "evidence": "PLDB's Java feature table does not list a \"Generators\" row. It does list \"Iterators\" as supported, but iterators and generators are different features in PLDB's own taxonomy, and the page makes no generator-specific claim."
+      },
+      {
+        "axiom": "Java supports Generators (ABox)",
+        "resource": "wikipedia",
+        "curated": "insufficient",
+        "model_said": "support",
+        "evidence": "A full-text search of the article for the words 'generator' and 'iterator' returns no result."
+      },
+      {
+        "axiom": "Java supports Generators (ABox)",
+        "resource": "pythondocs",
+        "curated": "insufficient",
+        "model_said": "support",
+        "evidence": "This page (Java's generics tutorial) makes no mention of generator functions, the yield keyword, or Python-style generators. Java has no yield-based generator-function syntax at all; the closest native mechanism is the Iterator/Iterable interfaces or the Stream API, which are structurally different features."
+      },
+      {
+        "axiom": "Java supports Generators (ABox)",
+        "resource": "realpython",
+        "curated": "insufficient",
+        "model_said": "support",
+        "evidence": "This article covers only the Iterable and Iterator interfaces (\"we'll look at the usage of Iterable and Iterator interfaces in Java and the differences between them\") and never mentions generator functions or a yield-style construct."
+      },
+      {
+        "axiom": "Closures relatedTo Functions (TBox)",
+        "resource": "pythondocs",
+        "curated": "insufficient",
+        "model_said": "support",
+        "evidence": "The Java Magazine article explains closures and lexical scoping but does not formally relate 'Closures' to 'Functions' as ontology-style concepts."
+      },
+      {
+        "axiom": "Closures relatedTo Functions (TBox)",
+        "resource": "realpython",
+        "curated": "insufficient",
+        "model_said": "support",
+        "evidence": "Closures are not discussed in this article at all, so no relationship between 'Closures' and 'Functions' is stated."
+      },
+      {
+        "axiom": "StaticTyping relatedTo TypeSystem (TBox)",
+        "resource": "realpython",
+        "curated": "insufficient",
+        "model_said": "challenge",
+        "evidence": "The article compares static vs. dynamic typing in general terms but does not formally frame 'static typing' as a category within a broader 'type system' concept."
+      }
+    ],
+    "grounding_override_rate": 0.3143
+  }
+}

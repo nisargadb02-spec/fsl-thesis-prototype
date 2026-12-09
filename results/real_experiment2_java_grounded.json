@@ -1,0 +1,407 @@
+{
+  "generated_utc": "2026-11-29T20:23:59.238071+00:00",
+  "language": "java",
+  "note": "REAL experiment: repeated real Claude API calls per axiom/resource pair. Any variation across runs is genuine model non-determinism, not simulated noise.",
+  "result": {
+    "model_used": "claude-haiku-4-5",
+    "grounding_required": true,
+    "n_runs": 5,
+    "per_axiom_resource": {
+      "abox_exceptions::pldb": {
+        "axiom": "Java supports Exceptions (ABox)",
+        "resource": "pldb",
+        "runs": [
+          "support",
+          "support",
+          "support",
+          "support",
+          "support"
+        ],
+        "majority_verdict": "support",
+        "stability_pct_matching_majority": 100.0,
+        "flip_count": 0
+      },
+      "abox_exceptions::wikipedia": {
+        "axiom": "Java supports Exceptions (ABox)",
+        "resource": "wikipedia",
+        "runs": [
+          "support",
+          "support",
+          "support",
+          "support",
+          "support"
+        ],
+        "majority_verdict": "support",
+        "stability_pct_matching_majority": 100.0,
+        "flip_count": 0
+      },
+      "abox_exceptions::pythondocs": {
+        "axiom": "Java supports Exceptions (ABox)",
+        "resource": "pythondocs",
+        "runs": [
+          "support",
+          "support",
+          "support",
+          "support",
+          "support"
+        ],
+        "majority_verdict": "support",
+        "stability_pct_matching_majority": 100.0,
+        "flip_count": 0
+      },
+      "abox_exceptions::realpython": {
+        "axiom": "Java supports Exceptions (ABox)",
+        "resource": "realpython",
+        "runs": [
+          "support",
+          "support",
+          "support",
+          "support",
+          "support"
+        ],
+        "majority_verdict": "support",
+        "stability_pct_matching_majority": 100.0,
+        "flip_count": 0
+      },
+      "abox_closures::pldb": {
+        "axiom": "Java supports Closures (ABox)",
+        "resource": "pldb",
+        "runs": [
+          "support",
+          "support",
+          "support",
+          "support",
+          "support"
+        ],
+        "majority_verdict": "support",
+        "stability_pct_matching_majority": 100.0,
+        "flip_count": 0
+      },
+      "abox_closures::wikipedia": {
+        "axiom": "Java supports Closures (ABox)",
+        "resource": "wikipedia",
+        "runs": [
+          "support",
+          "support",
+          "support",
+          "support",
+          "support"
+        ],
+        "majority_verdict": "support",
+        "stability_pct_matching_majority": 100.0,
+        "flip_count": 0
+      },
+      "abox_closures::pythondocs": {
+        "axiom": "Java supports Closures (ABox)",
+        "resource": "pythondocs",
+        "runs": [
+          "support",
+          "support",
+          "support",
+          "support",
+          "support"
+        ],
+        "majority_verdict": "support",
+        "stability_pct_matching_majority": 100.0,
+        "flip_count": 0
+      },
+      "abox_closures::realpython": {
+        "axiom": "Java supports Closures (ABox)",
+        "resource": "realpython",
+        "runs": [
+          "support",
+          "support",
+          "support",
+          "support",
+          "support"
+        ],
+        "majority_verdict": "support",
+        "stability_pct_matching_majority": 100.0,
+        "flip_count": 0
+      },
+      "abox_statictyping::pldb": {
+        "axiom": "Java supports StaticTyping (ABox)",
+        "resource": "pldb",
+        "runs": [
+          "support",
+          "support",
+          "support",
+          "support",
+          "support"
+        ],
+        "majority_verdict": "support",
+        "stability_pct_matching_majority": 100.0,
+        "flip_count": 0
+      },
+      "abox_statictyping::wikipedia": {
+        "axiom": "Java supports StaticTyping (ABox)",
+        "resource": "wikipedia",
+        "runs": [
+          "support",
+          "support",
+          "support",
+          "support",
+          "support"
+        ],
+        "majority_verdict": "support",
+        "stability_pct_matching_majority": 100.0,
+        "flip_count": 0
+      },
+      "abox_statictyping::pythondocs": {
+        "axiom": "Java supports StaticTyping (ABox)",
+        "resource": "pythondocs",
+        "runs": [
+          "support",
+          "support",
+          "support",
+          "support",
+          "support"
+        ],
+        "majority_verdict": "support",
+        "stability_pct_matching_majority": 100.0,
+        "flip_count": 0
+      },
+      "abox_statictyping::realpython": {
+        "axiom": "Java supports StaticTyping (ABox)",
+        "resource": "realpython",
+        "runs": [
+          "support",
+          "support",
+          "support",
+          "support",
+          "support"
+        ],
+        "majority_verdict": "support",
+        "stability_pct_matching_majority": 100.0,
+        "flip_count": 0
+      },
+      "abox_generators::pldb": {
+        "axiom": "Java supports Generators (ABox)",
+        "resource": "pldb",
+        "runs": [
+          "support",
+          "support",
+          "support",
+          "support",
+          "support"
+        ],
+        "majority_verdict": "support",
+        "stability_pct_matching_majority": 100.0,
+        "flip_count": 0
+      },
+      "abox_generators::wikipedia": {
+        "axiom": "Java supports Generators (ABox)",
+        "resource": "wikipedia",
+        "runs": [
+          "support",
+          "support",
+          "support",
+          "support",
+          "support"
+        ],
+        "majority_verdict": "support",
+        "stability_pct_matching_majority": 100.0,
+        "flip_count": 0
+      },
+      "abox_generators::pythondocs": {
+        "axiom": "Java supports Generators (ABox)",
+        "resource": "pythondocs",
+        "runs": [
+          "support",
+          "support",
+          "support",
+          "support",
+          "support"
+        ],
+        "majority_verdict": "support",
+        "stability_pct_matching_majority": 100.0,
+        "flip_count": 0
+      },
+      "abox_generators::realpython": {
+        "axiom": "Java supports Generators (ABox)",
+        "resource": "realpython",
+        "runs": [
+          "support",
+          "support",
+          "support",
+          "support",
+          "support"
+        ],
+        "majority_verdict": "support",
+        "stability_pct_matching_majority": 100.0,
+        "flip_count": 0
+      },
+      "tbox_exceptions_errorhandling::pldb": {
+        "axiom": "Exceptions relatedTo ErrorHandling (TBox)",
+        "resource": "pldb",
+        "runs": [
+          "insufficient",
+          "insufficient",
+          "insufficient",
+          "insufficient",
+          "insufficient"
+        ],
+        "majority_verdict": "insufficient",
+        "stability_pct_matching_majority": 100.0,
+        "flip_count": 0
+      },
+      "tbox_exceptions_errorhandling::wikipedia": {
+        "axiom": "Exceptions relatedTo ErrorHandling (TBox)",
+        "resource": "wikipedia",
+        "runs": [
+          "insufficient",
+          "insufficient",
+          "insufficient",
+          "insufficient",
+          "insufficient"
+        ],
+        "majority_verdict": "insufficient",
+        "stability_pct_matching_majority": 100.0,
+        "flip_count": 0
+      },
+      "tbox_exceptions_errorhandling::pythondocs": {
+        "axiom": "Exceptions relatedTo ErrorHandling (TBox)",
+        "resource": "pythondocs",
+        "runs": [
+          "insufficient",
+          "insufficient",
+          "support",
+          "insufficient",
+          "challenge"
+        ],
+        "majority_verdict": "insufficient",
+        "stability_pct_matching_majority": 60.0,
+        "flip_count": 2
+      },
+      "tbox_exceptions_errorhandling::realpython": {
+        "axiom": "Exceptions relatedTo ErrorHandling (TBox)",
+        "resource": "realpython",
+        "runs": [
+          "insufficient",
+          "insufficient",
+          "insufficient",
+          "insufficient",
+          "insufficient"
+        ],
+        "majority_verdict": "insufficient",
+        "stability_pct_matching_majority": 100.0,
+        "flip_count": 0
+      },
+      "tbox_closures_functions::pldb": {
+        "axiom": "Closures relatedTo Functions (TBox)",
+        "resource": "pldb",
+        "runs": [
+          "support",
+          "insufficient",
+          "insufficient",
+          "insufficient",
+          "insufficient"
+        ],
+        "majority_verdict": "insufficient",
+        "stability_pct_matching_majority": 80.0,
+        "flip_count": 1
+      },
+      "tbox_closures_functions::wikipedia": {
+        "axiom": "Closures relatedTo Functions (TBox)",
+        "resource": "wikipedia",
+        "runs": [
+          "insufficient",
+          "insufficient",
+          "support",
+          "insufficient",
+          "insufficient"
+        ],
+        "majority_verdict": "insufficient",
+        "stability_pct_matching_majority": 80.0,
+        "flip_count": 1
+      },
+      "tbox_closures_functions::pythondocs": {
+        "axiom": "Closures relatedTo Functions (TBox)",
+        "resource": "pythondocs",
+        "runs": [
+          "challenge",
+          "challenge",
+          "support",
+          "support",
+          "insufficient"
+        ],
+        "majority_verdict": "challenge",
+        "stability_pct_matching_majority": 40.0,
+        "flip_count": 3
+      },
+      "tbox_closures_functions::realpython": {
+        "axiom": "Closures relatedTo Functions (TBox)",
+        "resource": "realpython",
+        "runs": [
+          "insufficient",
+          "insufficient",
+          "insufficient",
+          "insufficient",
+          "insufficient"
+        ],
+        "majority_verdict": "insufficient",
+        "stability_pct_matching_majority": 100.0,
+        "flip_count": 0
+      },
+      "tbox_statictyping_typesystem::pldb": {
+        "axiom": "StaticTyping relatedTo TypeSystem (TBox)",
+        "resource": "pldb",
+        "runs": [
+          "insufficient",
+          "insufficient",
+          "insufficient",
+          "insufficient",
+          "insufficient"
+        ],
+        "majority_verdict": "insufficient",
+        "stability_pct_matching_majority": 100.0,
+        "flip_count": 0
+      },
+      "tbox_statictyping_typesystem::wikipedia": {
+        "axiom": "StaticTyping relatedTo TypeSystem (TBox)",
+        "resource": "wikipedia",
+        "runs": [
+          "challenge",
+          "challenge",
+          "challenge",
+          "challenge",
+          "challenge"
+        ],
+        "majority_verdict": "challenge",
+        "stability_pct_matching_majority": 100.0,
+        "flip_count": 0
+      },
+      "tbox_statictyping_typesystem::pythondocs": {
+        "axiom": "StaticTyping relatedTo TypeSystem (TBox)",
+        "resource": "pythondocs",
+        "runs": [
+          "insufficient",
+          "insufficient",
+          "insufficient",
+          "insufficient",
+          "insufficient"
+        ],
+        "majority_verdict": "insufficient",
+        "stability_pct_matching_majority": 100.0,
+        "flip_count": 0
+      },
+      "tbox_statictyping_typesystem::realpython": {
+        "axiom": "StaticTyping relatedTo TypeSystem (TBox)",
+        "resource": "realpython",
+        "runs": [
+          "challenge",
+          "challenge",
+          "insufficient",
+          "challenge",
+          "challenge"
+        ],
+        "majority_verdict": "challenge",
+        "stability_pct_matching_majority": 80.0,
+        "flip_count": 1
+      }
+    },
+    "average_stability_pct": 94.3,
+    "n_axiom_resource_pairs_with_any_flip": 5,
+    "n_axiom_resource_pairs_total": 28
+  }
+}

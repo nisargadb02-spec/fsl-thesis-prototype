@@ -1,0 +1,134 @@
+{
+  "generated_utc": "2026-11-08T23:17:42.987258+00:00",
+  "language": "python",
+  "note": "REAL experiment: verdicts extracted by an actual Claude API call, blind to the curated ground truth. Compare against results/prototype_results.json's experiment1 (curated-verdict version) and the simulated Experiments 2-4.",
+  "result": {
+    "model_used": "claude-haiku-4-5",
+    "grounding_required": false,
+    "per_axiom": {
+      "abox_exceptions": {
+        "model_verdicts": {
+          "fsl": "support",
+          "pldb": "support",
+          "wikipedia": "support",
+          "pythondocs": "support"
+        },
+        "curated_verdicts": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "support",
+          "pythondocs": "support"
+        },
+        "external_percent_agreement": 1.0
+      },
+      "abox_closures": {
+        "model_verdicts": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "insufficient",
+          "pythondocs": "support"
+        },
+        "curated_verdicts": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "insufficient",
+          "pythondocs": "support"
+        },
+        "external_percent_agreement": 0.3333333333333333
+      },
+      "abox_statictyping": {
+        "model_verdicts": {
+          "fsl": "support",
+          "pldb": "support",
+          "wikipedia": "challenge",
+          "pythondocs": "support"
+        },
+        "curated_verdicts": {
+          "fsl": "support",
+          "pldb": "support",
+          "wikipedia": "challenge",
+          "pythondocs": "challenge"
+        },
+        "external_percent_agreement": 0.3333333333333333
+      },
+      "abox_generators": {
+        "model_verdicts": {
+          "fsl": "support",
+          "pldb": "support",
+          "wikipedia": "support",
+          "pythondocs": "support"
+        },
+        "curated_verdicts": {
+          "fsl": "support",
+          "pldb": "support",
+          "wikipedia": "support",
+          "pythondocs": "support"
+        },
+        "external_percent_agreement": 1.0
+      },
+      "tbox_exceptions_errorhandling": {
+        "model_verdicts": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "insufficient",
+          "pythondocs": "insufficient"
+        },
+        "curated_verdicts": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "insufficient",
+          "pythondocs": "insufficient"
+        },
+        "external_percent_agreement": 1.0
+      },
+      "tbox_closures_functions": {
+        "model_verdicts": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "insufficient",
+          "pythondocs": "insufficient"
+        },
+        "curated_verdicts": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "insufficient",
+          "pythondocs": "insufficient"
+        },
+        "external_percent_agreement": 1.0
+      },
+      "tbox_statictyping_typesystem": {
+        "model_verdicts": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "insufficient",
+          "pythondocs": "insufficient"
+        },
+        "curated_verdicts": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "insufficient",
+          "pythondocs": "insufficient"
+        },
+        "external_percent_agreement": 1.0
+      }
+    },
+    "overall_krippendorff_alpha": 0.6638655462184875,
+    "pairwise_cohens_kappa": {
+      "pldb_vs_wikipedia": 0.7407407407407407,
+      "pldb_vs_pythondocs": 0.7199999999999999,
+      "wikipedia_vs_pythondocs": 0.517241379310345
+    },
+    "extraction_accuracy_vs_curated": 0.9286,
+    "n_calls": 28,
+    "grounding_overrides": [
+      {
+        "axiom": "Python supports Exceptions (ABox)",
+        "resource": "pldb",
+        "curated": "insufficient",
+        "model_said": "support",
+        "evidence": "PLDB's Python concept page has no dedicated exception-handling feature field. 'except', 'finally' and 'raise' appear only as keywords in its keyword list and code examples, not as a checked feature."
+      }
+    ],
+    "grounding_override_rate": 0.0357
+  }
+}

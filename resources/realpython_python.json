@@ -1,0 +1,15 @@
+{
+  "resource": "RealPython",
+  "role": "external — community technical resource (tutorials & reference glossary)",
+  "language": "Python",
+  "evidence_sourced": "live, 2026-11-09, from realpython.com's keyword/glossary reference pages",
+  "axioms": {
+    "abox_exceptions": {"verdict": "support", "evidence": "\"In Python, the try keyword defines a block of code that you want to attempt to run. The try block is typically followed by one or more except blocks to catch and handle exceptions.\"", "source_url": "https://realpython.com/ref/keywords/try/"},
+    "abox_closures": {"verdict": "support", "evidence": "\"A closure is a function object that has access to variables in its enclosing (containing) lexical scope.\"", "source_url": "https://realpython.com/ref/glossary/closure/"},
+    "abox_statictyping": {"verdict": "challenge", "evidence": "Defines static typing as type-checking verified before execution (usually at compile time), then states Python \"uses type hints, which are typically consumed by an external static type checker but don't prevent or affect execution\" -- i.e. Python's own runtime does not perform static typing natively.", "source_url": "https://realpython.com/ref/computer-science-glossary/static-typing/"},
+    "abox_generators": {"verdict": "support", "evidence": "\"In Python, a generator is a function that returns a generator iterator. The returned object allows you to iterate over data without the need to store the entire dataset in memory at once.\"", "source_url": "https://realpython.com/ref/glossary/generator/"},
+    "tbox_exceptions_errorhandling": {"verdict": "insufficient", "evidence": "The try/except reference page describes the exception-handling mechanism itself but does not state a formal conceptual relationship such as 'Exceptions relatedTo ErrorHandling' as an ontology-style assertion.", "source_url": "https://realpython.com/ref/keywords/try/"},
+    "tbox_closures_functions": {"verdict": "insufficient", "evidence": "The closure glossary entry defines closures as function objects but does not formally relate 'Closures' to 'Functions' as ontology-style concepts.", "source_url": "https://realpython.com/ref/glossary/closure/"},
+    "tbox_statictyping_typesystem": {"verdict": "insufficient", "evidence": "The static-typing glossary entry defines the term generally and notes Python's type hints are external/non-enforced, but does not formally frame 'static typing' as a conceptual category within a broader 'type system' concept.", "source_url": "https://realpython.com/ref/computer-science-glossary/static-typing/"}
+  }
+}

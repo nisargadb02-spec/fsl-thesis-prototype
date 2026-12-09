@@ -1,0 +1,14 @@
+{
+  "resource": "FSL",
+  "role": "ontology (the thing being assessed, not an external arrow)",
+  "language": "Java",
+  "axioms": {
+    "abox_exceptions": {"verdict": "support", "evidence": "FSL: Java nativelySupports Exceptions (checked and unchecked exceptions, try/catch/finally)."},
+    "abox_closures": {"verdict": "support", "evidence": "FSL: Java nativelySupports Closures (lambda expressions since Java 8, capturing effectively-final enclosing variables)."},
+    "abox_statictyping": {"verdict": "support", "evidence": "FSL: Java nativelySupports StaticTyping (compile-time type checking, enforced, unlike Python's optional/gradual typing)."},
+    "abox_generators": {"verdict": "challenge", "evidence": "FSL's Python-derived claim 'nativelySupports Generators' does NOT carry over to Java as-is: Java has no yield-based generator-function syntax. Iteration is expressed instead via the Iterator/Iterable interfaces or the Stream API. This is a genuine cross-language finding -- the ontology's claim needs language-specific revision, not a blanket carry-over."},
+    "tbox_exceptions_errorhandling": {"verdict": "support", "evidence": "FSL: Exceptions relatedTo ErrorHandling."},
+    "tbox_closures_functions": {"verdict": "support", "evidence": "FSL: Closures relatedTo Functions (first-class behavior via functional interfaces)."},
+    "tbox_statictyping_typesystem": {"verdict": "support", "evidence": "FSL: StaticTyping relatedTo TypeSystem."}
+  }
+}

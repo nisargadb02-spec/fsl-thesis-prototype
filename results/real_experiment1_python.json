@@ -1,0 +1,148 @@
+{
+  "generated_utc": "2026-11-08T22:38:27.636319+00:00",
+  "language": "python",
+  "note": "REAL experiment: verdicts extracted by an actual Claude API call, blind to the curated ground truth. Compare against results/prototype_results.json's experiment1 (curated-verdict version) and the simulated Experiments 2-4.",
+  "result": {
+    "model_used": "claude-haiku-4-5",
+    "grounding_required": false,
+    "per_axiom": {
+      "abox_exceptions": {
+        "model_verdicts": {
+          "fsl": "support",
+          "pldb": "support",
+          "wikipedia": "support",
+          "pythondocs": "support"
+        },
+        "curated_verdicts": {
+          "fsl": "support",
+          "pldb": "support",
+          "wikipedia": "support",
+          "pythondocs": "support"
+        },
+        "external_percent_agreement": 1.0
+      },
+      "abox_closures": {
+        "model_verdicts": {
+          "fsl": "support",
+          "pldb": "challenge",
+          "wikipedia": "support",
+          "pythondocs": "support"
+        },
+        "curated_verdicts": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "support",
+          "pythondocs": "support"
+        },
+        "external_percent_agreement": 0.3333333333333333
+      },
+      "abox_statictyping": {
+        "model_verdicts": {
+          "fsl": "support",
+          "pldb": "challenge",
+          "wikipedia": "support",
+          "pythondocs": "support"
+        },
+        "curated_verdicts": {
+          "fsl": "support",
+          "pldb": "challenge",
+          "wikipedia": "insufficient",
+          "pythondocs": "support"
+        },
+        "external_percent_agreement": 0.3333333333333333
+      },
+      "abox_generators": {
+        "model_verdicts": {
+          "fsl": "support",
+          "pldb": "challenge",
+          "wikipedia": "support",
+          "pythondocs": "support"
+        },
+        "curated_verdicts": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "support",
+          "pythondocs": "support"
+        },
+        "external_percent_agreement": 0.3333333333333333
+      },
+      "tbox_exceptions_errorhandling": {
+        "model_verdicts": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "support",
+          "pythondocs": "support"
+        },
+        "curated_verdicts": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "support",
+          "pythondocs": "support"
+        },
+        "external_percent_agreement": 0.3333333333333333
+      },
+      "tbox_closures_functions": {
+        "model_verdicts": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "support",
+          "pythondocs": "support"
+        },
+        "curated_verdicts": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "support",
+          "pythondocs": "support"
+        },
+        "external_percent_agreement": 0.3333333333333333
+      },
+      "tbox_statictyping_typesystem": {
+        "model_verdicts": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "support",
+          "pythondocs": "support"
+        },
+        "curated_verdicts": {
+          "fsl": "support",
+          "pldb": "insufficient",
+          "wikipedia": "support",
+          "pythondocs": "support"
+        },
+        "external_percent_agreement": 0.3333333333333333
+      }
+    },
+    "overall_krippendorff_alpha": -0.21212121212121215,
+    "pairwise_cohens_kappa": {
+      "pldb_vs_wikipedia": 0.0,
+      "pldb_vs_pythondocs": 0.0,
+      "wikipedia_vs_pythondocs": 1.0
+    },
+    "extraction_accuracy_vs_curated": 0.8929,
+    "n_calls": 28,
+    "grounding_overrides": [
+      {
+        "axiom": "Python supports Closures (ABox)",
+        "resource": "pldb",
+        "curated": "insufficient",
+        "model_said": "challenge",
+        "evidence": "PLDB has no hasClosures field for this language record."
+      },
+      {
+        "axiom": "Python supports StaticTyping (ABox)",
+        "resource": "wikipedia",
+        "curated": "insufficient",
+        "model_said": "support",
+        "evidence": "Wikipedia: Python is described as dynamically typed, with optional static type checking via type hints (PEP 484) layered on top \u2014 the article does not state support or non-support cleanly."
+      },
+      {
+        "axiom": "Python supports Generators (ABox)",
+        "resource": "pldb",
+        "curated": "insufficient",
+        "model_said": "challenge",
+        "evidence": "PLDB has no hasGenerators field for this language record."
+      }
+    ],
+    "grounding_override_rate": 0.1071
+  }
+}

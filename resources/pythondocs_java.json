@@ -1,0 +1,15 @@
+{
+  "resource": "OfficialJavaDocs",
+  "role": "external -- official language documentation (Oracle Java Tutorials / Java Magazine)",
+  "language": "Java",
+  "evidence_sourced": "live, 2026-11-17, from docs.oracle.com's Java Tutorials and the official Oracle Java Magazine (blogs.oracle.com)",
+  "axioms": {
+    "abox_exceptions": {"verdict": "support", "evidence": "\"An exception is an event, which occurs during the execution of a program, that disrupts the normal flow of the program's instructions.\"", "source_url": "https://docs.oracle.com/javase/tutorial/essential/exceptions/definition.html"},
+    "abox_closures": {"verdict": "support", "evidence": "\"Since this lambda expression closes over the scope of its definition, it's also referred to as a closure.\"", "source_url": "https://blogs.oracle.com/javamagazine/post/functional-programming-in-java-part-2-lambda-reuse-lexical-scoping-and-closures-and-reduce"},
+    "abox_statictyping": {"verdict": "support", "evidence": "\"A Java compiler applies strong type checking to generic code and issues errors if the code violates type safety.\" / \"Stronger type checks at compile time.\"", "source_url": "https://docs.oracle.com/javase/tutorial/java/generics/why.html"},
+    "abox_generators": {"verdict": "insufficient", "evidence": "This page (Java's generics tutorial) makes no mention of generator functions, the yield keyword, or Python-style generators. Java has no yield-based generator-function syntax at all; the closest native mechanism is the Iterator/Iterable interfaces or the Stream API, which are structurally different features.", "source_url": "https://docs.oracle.com/javase/tutorial/java/generics/why.html"},
+    "tbox_exceptions_errorhandling": {"verdict": "insufficient", "evidence": "The tutorial explains the exception mechanism itself but does not state a formal conceptual relationship such as 'Exceptions relatedTo ErrorHandling' as an ontology-style assertion.", "source_url": "https://docs.oracle.com/javase/tutorial/essential/exceptions/definition.html"},
+    "tbox_closures_functions": {"verdict": "insufficient", "evidence": "The Java Magazine article explains closures and lexical scoping but does not formally relate 'Closures' to 'Functions' as ontology-style concepts.", "source_url": "https://blogs.oracle.com/javamagazine/post/functional-programming-in-java-part-2-lambda-reuse-lexical-scoping-and-closures-and-reduce"},
+    "tbox_statictyping_typesystem": {"verdict": "insufficient", "evidence": "The generics tutorial discusses compile-time type checking but does not formally frame 'static typing' as a conceptual category within a broader 'type system' concept.", "source_url": "https://docs.oracle.com/javase/tutorial/java/generics/why.html"}
+  }
+}

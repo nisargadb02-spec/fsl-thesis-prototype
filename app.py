@@ -4,7 +4,7 @@ Streamlit dashboard for the FSL agreement-based assessment prototype.
 Same logic as prototype.py (metrics.py, extractor.py, the four experiments) --
 this file only adds a browser UI on top so it can run locally with
 `streamlit run app.py`, or be deployed to Streamlit Community Cloud for a
-shareable link, the same way observer-effect-llms.streamlit.app works.
+shareable link.
 
 Nothing about the underlying computation changes: Experiment 1 is still the
 real agreement computation over hand-curated resource positions; Experiments

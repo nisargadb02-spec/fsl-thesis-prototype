@@ -2,31 +2,35 @@
 """
 FSL agreement-based assessment -- end-to-end structural prototype.
 
-Covers all four dimensions from the exposé (Section 6.3) on one small,
-self-contained case: Python, 7 axioms (4 ABox + 3 TBox), 4 resources
-(FSL + 3 external: PLDB, Wikipedia, PythonDocs).
+Covers all four dimensions from the exposé (Section 6.3), for two
+languages: Python and Java, 7 axioms each (4 ABox + 3 TBox), 4 resources
+per language (FSL + 3 external arrows: PLDB, Wikipedia, official docs,
+a community reference).
 
-WHAT IS REAL vs SIMULATED (read this before showing anyone the numbers):
-- The curated verdicts in resources/*.json are REAL in the sense that a
-  human (you) read/knows the actual Python language behaviour and wrote
-  them by hand -- they are NOT extracted by an LLM. They play the role
-  "ground truth the extractor should recover."
+WHAT IS REAL vs SIMULATED:
+- The curated verdicts in resources/*.json are real: hand-curated and
+  cited from actual sources describing each language's behaviour, not
+  extracted by an LLM. They play the role "ground truth the extractor
+  should recover."
 - Experiment 1 runs directly on those curated verdicts -- no simulation.
-  Its numbers are a genuine agreement computation over genuine (if
-  hand-entered) resource positions.
-- Experiments 2-4 need many extraction attempts to say anything about
-  stability/configuration/cost, so they run the curated verdicts through
-  extractor.NoisyExtractor, a seeded noise function -- NOT a language
-  model. Their *mechanics* (the metrics, the comparison structure) are
-  exactly what the thesis methodology calls for; their *inputs* are a
-  stand-in until a real LLM call replaces NoisyExtractor.extract().
+  Its numbers are a genuine agreement computation over genuine, cited
+  resource positions.
+- Experiments 2-4, in this file, run the curated verdicts through
+  extractor.NoisyExtractor, a seeded noise function, so the methodology
+  (stability, configuration effects, cost/agreement trade-off) can be
+  demonstrated without an API key. Their *mechanics* are exactly what the
+  thesis methodology calls for; these particular *inputs* are simulated.
+- A real-LLM extraction path exists too: extractor.ClaudeExtractor, run
+  via run_real_experiment1.py .. run_real_experiment4.py, makes actual
+  Claude API calls instead of simulated noise, for either language.
 
-HOW TO EXTEND TO JAVA / JAVASCRIPT:
-  1. Copy resources/*_python.json to *_java.json (etc.), keep the same
-     axiom_id keys, rewrite "verdict" and "evidence" for that language.
+ADDING A THIRD LANGUAGE (e.g. JavaScript):
+  1. Copy resources/*_java.json to *_javascript.json, keep the same
+     axiom_id keys, rewrite "verdict" and "evidence" with real, cited
+     evidence for that language.
   2. Add the language to LANGUAGES below.
-  3. Re-run. Everything else (metrics, experiments, report) is language-
-     agnostic.
+  3. Re-run. Everything else (metrics, experiments, axiom_labels_for,
+     report) is language-agnostic already.
 """
 from __future__ import annotations
 import json
